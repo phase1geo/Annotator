@@ -503,6 +503,9 @@ public class CanvasItems {
     var item = new CanvasItemImage( _canvas, false, _canvas.props.get_properties( CanvasTool.STICKER ) );
     if( !loading ) {
       position_item( item, 50, 50 );
+      if( add_mode == CanvasToolAddMode.CLASSIC ) {
+        add_sticker( item );
+      }
     }
     return( item );
   }
@@ -510,7 +513,12 @@ public class CanvasItems {
   private CanvasItem create_image( bool loading = false ) {
     var item = new CanvasItemImage( _canvas, true, _canvas.props.get_properties( CanvasTool.IMAGE ) );
     if( !loading ) {
-      position_item( item, item.bbox.width, item.bbox.height );
+      if( add_mode == CanvasToolAddMode.CLASSIC ) {
+        position_item( item, 200, 100 );
+        add_image( item );
+      } else {
+        position_item( item, item.bbox.width, item.bbox.height );
+      }
     }
     return( item );
   }
