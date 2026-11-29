@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.annotator\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-23 09:57-0600\n"
+"POT-Creation-Date: 2026-11-28 19:45-0600\n"
 "PO-Revision-Date: 2026-05-31 09:44+0800\n"
 "Last-Translator: Peter Dave Hello <hsu@peterdavehello.org>\n"
 "Language-Team: \n"
@@ -33,12 +33,12 @@ msgstr "AppCenter 中的 Annotator"
 msgid "Flatpak Runtime: %s"
 msgstr "Flatpak 執行環境：%s"
 
-#: src/Application.vala:49 src/exports/ExportEditable.vala:31
-#: src/MainWindow.vala:195 src/MainWindow.vala:432
+#: src/Application.vala:52 src/exports/ExportEditable.vala:31
+#: src/MainWindow.vala:198 src/MainWindow.vala:439
 msgid "Annotator"
 msgstr "Annotator"
 
-#: src/Application.vala:77
+#: src/Application.vala:87
 msgid ""
 "\n"
 "ERROR:  Unable to read image from standard input\n"
@@ -46,31 +46,31 @@ msgstr ""
 "\n"
 "錯誤：無法從標準輸入讀取圖片\n"
 
-#: src/Application.vala:82
+#: src/Application.vala:92
 msgid "Image paste error"
 msgstr "圖片貼上錯誤"
 
-#: src/Application.vala:82
+#: src/Application.vala:92
 msgid "Image does not exist on the clipboard"
 msgstr "剪貼簿中沒有圖片"
 
-#: src/Application.vala:96
+#: src/Application.vala:106
 msgid "Opening file"
 msgstr "正在開啟檔案"
 
-#: src/Application.vala:114
+#: src/Application.vala:124
 msgid "Display version number."
 msgstr "顯示版本編號。"
 
-#: src/Application.vala:115
+#: src/Application.vala:125
 msgid "Annotate clipboard image."
 msgstr "標註剪貼簿圖片。"
 
-#: src/Application.vala:116
+#: src/Application.vala:126
 msgid "Take and annotate a screenshot."
 msgstr "擷取並標註螢幕截圖。"
 
-#: src/Application.vala:117
+#: src/Application.vala:127
 msgid "Uses image data from standard input"
 msgstr "使用來自標準輸入的圖片資料"
 
@@ -91,7 +91,7 @@ msgstr "裁切圖片"
 msgid "Image to Clipboard"
 msgstr "從剪貼簿貼上圖片"
 
-#: src/CanvasItemRotatable.vala:255
+#: src/CanvasItemRotatable.vala:280
 #, fuzzy
 msgid "rotate item"
 msgstr "移動物件"
@@ -124,29 +124,29 @@ msgstr "序號："
 msgid "Points:"
 msgstr "頂點數："
 
-#: src/canvas_items/CanvasItemText.vala:116 src/CanvasItems.vala:127
+#: src/canvas_items/CanvasItemText.vala:101 src/CanvasItems.vala:127
 msgid "Text"
 msgstr "文字"
 
-#: src/canvas_items/CanvasItemText.vala:1038 src/CanvasItems.vala:1402
+#: src/canvas_items/CanvasItemText.vala:1031 src/CanvasItems.vala:1493
 #: src/FormatBar.vala:60
 msgid "Copy"
 msgstr "複製"
 
-#: src/canvas_items/CanvasItemText.vala:1041 src/CanvasItems.vala:1403
+#: src/canvas_items/CanvasItemText.vala:1034 src/CanvasItems.vala:1494
 #: src/FormatBar.vala:66
 msgid "Cut"
 msgstr "剪下"
 
-#: src/canvas_items/CanvasItemText.vala:1045
+#: src/canvas_items/CanvasItemText.vala:1038
 msgid "Paste"
 msgstr "貼上"
 
-#: src/canvas_items/CanvasItemText.vala:1050
+#: src/canvas_items/CanvasItemText.vala:1043
 msgid "Select All"
 msgstr "全選"
 
-#: src/canvas_items/CanvasItemText.vala:1055
+#: src/canvas_items/CanvasItemText.vala:1048
 msgid "Insert Emoji"
 msgstr "插入表情符號"
 
@@ -208,73 +208,73 @@ msgstr "貼圖"
 msgid "Image"
 msgstr "圖片"
 
-#: src/CanvasItems.vala:529
+#: src/CanvasItems.vala:597
 msgid "Open Insertion Image"
 msgstr "開啟要插入的圖片"
 
-#: src/CanvasItems.vala:1315
+#: src/CanvasItems.vala:1411
 msgid "move items"
 msgstr "移動物件"
 
-#: src/CanvasItems.vala:1406
+#: src/CanvasItems.vala:1497
 msgid "Delete"
 msgstr "刪除"
 
-#: src/CanvasItems.vala:1409
+#: src/CanvasItems.vala:1500
 msgid "Group"
 msgstr ""
 
-#: src/CanvasItems.vala:1410
+#: src/CanvasItems.vala:1501
 msgid "Ungroup"
 msgstr ""
 
-#: src/CanvasItems.vala:1414
+#: src/CanvasItems.vala:1505
 msgid "Send to Front"
 msgstr "移到最前面"
 
-#: src/CanvasItems.vala:1415
+#: src/CanvasItems.vala:1506
 msgid "Send Forward"
 msgstr ""
 
-#: src/CanvasItems.vala:1416
+#: src/CanvasItems.vala:1507
 #, fuzzy
 msgid "Send Backward"
 msgstr "移到最後面"
 
-#: src/CanvasItems.vala:1417
+#: src/CanvasItems.vala:1508
 msgid "Send to Back"
 msgstr "移到最後面"
 
-#: src/CanvasItems.vala:1421
+#: src/CanvasItems.vala:1512
 msgid "Save As Custom"
 msgstr "另存成自訂物件"
 
-#: src/CanvasItems.vala:1426
+#: src/CanvasItems.vala:1517
 #, fuzzy
 msgid "Flatten"
 msgstr "電量滿"
 
-#: src/CanvasItems.vala:1577
+#: src/CanvasItems.vala:1668
 #, fuzzy
 msgid "send to front"
 msgstr "移到最前面"
 
-#: src/CanvasItems.vala:1591
+#: src/CanvasItems.vala:1682
 #, fuzzy
 msgid "send forward"
 msgstr "移到最後面"
 
-#: src/CanvasItems.vala:1605
+#: src/CanvasItems.vala:1696
 #, fuzzy
 msgid "send backward"
 msgstr "移到最後面"
 
-#: src/CanvasItems.vala:1619
+#: src/CanvasItems.vala:1710
 #, fuzzy
 msgid "send to back"
 msgstr "移到最後面"
 
-#: src/CanvasItem.vala:323
+#: src/CanvasItem.vala:408
 msgid "resize item"
 msgstr "調整物件大小"
 
@@ -299,19 +299,19 @@ msgstr "自訂形狀"
 msgid "Selection Tool"
 msgstr "選取"
 
-#: src/CanvasToolbar.vala:563
+#: src/CanvasToolbar.vala:564
 msgid "Crop Image"
 msgstr "裁切圖片"
 
-#: src/CanvasToolbar.vala:594 src/Resizer.vala:186
+#: src/CanvasToolbar.vala:595 src/Resizer.vala:186
 msgid "Resize Image"
 msgstr "調整圖片大小"
 
-#: src/CanvasToolbar.vala:625
+#: src/CanvasToolbar.vala:626
 msgid "Pick Color To Clipboard"
 msgstr "挑選顏色至剪貼簿"
 
-#: src/CanvasToolbar.vala:652
+#: src/CanvasToolbar.vala:653
 msgid ""
 "Drag To Create Image File\n"
 "\n"
@@ -415,79 +415,79 @@ msgid "Selected Blur Properties"
 msgstr "字型屬性"
 
 #: src/CanvasToolButton.vala:332 src/CanvasToolButton.vala:339
-#: src/CanvasToolButton.vala:996
+#: src/CanvasToolButton.vala:994
 #, fuzzy
 msgid "Font"
 msgstr "字型："
 
-#: src/CanvasToolButton.vala:448
+#: src/CanvasToolButton.vala:446
 msgid "Right-click for tool options"
 msgstr ""
 
-#: src/CanvasToolButton.vala:546
+#: src/CanvasToolButton.vala:544
 #, fuzzy
 msgid "Border"
 msgstr "形狀邊框"
 
-#: src/CanvasToolButton.vala:564
+#: src/CanvasToolButton.vala:562
 #, fuzzy
 msgid "Border Color"
 msgstr "形狀顏色"
 
-#: src/CanvasToolButton.vala:571 src/CanvasToolButton.vala:700
-#: src/CanvasToolButton.vala:910 src/CanvasToolButton.vala:1022
+#: src/CanvasToolButton.vala:569 src/CanvasToolButton.vala:698
+#: src/CanvasToolButton.vala:908 src/CanvasToolButton.vala:1020
 #, fuzzy
 msgid "Choose Color"
 msgstr "形狀顏色"
 
-#: src/CanvasToolButton.vala:591
+#: src/CanvasToolButton.vala:589
 msgid "Border Width"
 msgstr "邊框寬度"
 
-#: src/CanvasToolButton.vala:633
+#: src/CanvasToolButton.vala:631
 #, fuzzy
 msgid "Border Dash"
 msgstr "邊框寬度"
 
-#: src/CanvasToolButton.vala:694
+#: src/CanvasToolButton.vala:692
 #, fuzzy
 msgid "Line Color"
 msgstr "已填入篩選器"
 
-#: src/CanvasToolButton.vala:720
+#: src/CanvasToolButton.vala:718
 #, fuzzy
 msgid "Line Width"
 msgstr "邊框寬度"
 
-#: src/CanvasToolButton.vala:762
+#: src/CanvasToolButton.vala:760
 #, fuzzy
 msgid "Line Dash"
 msgstr "折線圖"
 
-#: src/CanvasToolButton.vala:882
+#: src/CanvasToolButton.vala:880
 msgid "Fill"
 msgstr ""
 
-#: src/CanvasToolButton.vala:900
+#: src/CanvasToolButton.vala:898
 #, fuzzy
 msgid "Fill Color"
 msgstr "已填入篩選器"
 
-#: src/CanvasToolButton.vala:943
+#: src/CanvasToolButton.vala:941
 msgid "Alpha"
 msgstr ""
 
-#: src/CanvasToolButton.vala:970
+#: src/CanvasToolButton.vala:968
 #, fuzzy
 msgid "Outline"
 msgstr "橢圓外框"
 
-#: src/CanvasToolButton.vala:1002
+#: src/CanvasToolButton.vala:1000
 #, fuzzy
 msgid "Select Font"
 msgstr "選取"
 
-#: src/CanvasToolButton.vala:1016
+#: src/CanvasToolButton.vala:1014
 #, fuzzy
 msgid "Font Color"
 msgstr "套用字型色彩"
@@ -642,94 +642,165 @@ msgstr "變更字型色彩"
 msgid "Clear all formatting"
 msgstr "清除所有格式"
 
-#: src/MainWindow.vala:200
+#: src/MainWindow.vala:203
 msgid "Open Image"
 msgstr "開啟圖片"
 
-#: src/MainWindow.vala:206
+#: src/MainWindow.vala:209
 msgid "Take Screenshot"
 msgstr "擷取螢幕截圖"
 
-#: src/MainWindow.vala:214 src/StickerSet.vala:307 src/UndoBuffer.vala:91
+#: src/MainWindow.vala:217 src/StickerSet.vala:307 src/UndoBuffer.vala:91
 msgid "Undo"
 msgstr "復原"
 
-#: src/MainWindow.vala:221 src/StickerSet.vala:308 src/UndoBuffer.vala:98
+#: src/MainWindow.vala:224 src/StickerSet.vala:308 src/UndoBuffer.vala:98
 msgid "Redo"
 msgstr "重做"
 
-#: src/MainWindow.vala:241
+#: src/MainWindow.vala:246
+msgid "Preferences…"
+msgstr ""
+
+#: src/MainWindow.vala:247
 msgid "Shortcuts Cheatsheet…"
 msgstr "快速鍵速查表…"
 
-#: src/MainWindow.vala:244
+#: src/MainWindow.vala:248
+msgid "Release Notes…"
+msgstr ""
+
+#: src/MainWindow.vala:251
 msgid "About Annotator"
 msgstr "關於 Annotator"
 
-#: src/MainWindow.vala:253
+#: src/MainWindow.vala:260
 msgid "Properties"
 msgstr "屬性"
 
-#: src/MainWindow.vala:275
+#: src/MainWindow.vala:282
 msgid "Copy To Clipboard"
 msgstr "複製到剪貼簿"
 
-#: src/MainWindow.vala:276
+#: src/MainWindow.vala:283
 msgid "Print…"
 msgstr "列印…"
 
-#: src/MainWindow.vala:295
+#: src/MainWindow.vala:302
 msgid "Export Image"
 msgstr "匯出圖片"
 
-#: src/MainWindow.vala:323
+#: src/MainWindow.vala:330
 msgid "Zoom to Fit Window"
 msgstr "縮放至視窗大小"
 
-#: src/MainWindow.vala:331 src/MainWindow.vala:823
+#: src/MainWindow.vala:338 src/MainWindow.vala:846
 #, c-format
 msgid "Zoom (%d%%)"
 msgstr "縮放 (%d%%)"
 
-#: src/MainWindow.vala:343
+#: src/MainWindow.vala:350
 msgid "Welcome to Annotator"
 msgstr "歡迎使用 Annotator"
 
-#: src/MainWindow.vala:345
+#: src/MainWindow.vala:352
 msgid "Let's get started annotating an image"
 msgstr "開始標註圖片吧"
 
-#: src/MainWindow.vala:372
+#: src/MainWindow.vala:379
 msgid "Open Image From File"
 msgstr "從檔案開啟圖片"
 
-#: src/MainWindow.vala:372
+#: src/MainWindow.vala:379
 msgid "Open a PNG, JPEG, TIFF, BMP or Annotator file"
 msgstr "開啟 PNG、JPEG、TIFF、BMP 或 Annotator 檔案"
 
-#: src/MainWindow.vala:375
+#: src/MainWindow.vala:382
 msgid "Paste Image From Clipboard"
 msgstr "從剪貼簿貼上圖片"
 
-#: src/MainWindow.vala:375
+#: src/MainWindow.vala:382
 msgid "Open an image from the clipboard"
 msgstr "從剪貼簿開啟圖片"
 
-#: src/MainWindow.vala:378
+#: src/MainWindow.vala:385
 msgid "Take A Screenshot"
 msgstr "擷取螢幕截圖"
 
-#: src/MainWindow.vala:378
+#: src/MainWindow.vala:385
 msgid "Open an image from a screenshot"
 msgstr "從螢幕截圖開啟圖片"
 
-#: src/MainWindow.vala:439
+#: src/MainWindow.vala:446
 msgid "All Loadable Formats"
 msgstr "所有可載入格式"
 
-#: src/MainWindow.vala:462
+#: src/MainWindow.vala:469
 msgid "Open Image File"
 msgstr "開啟圖片檔案"
+
+#: src/Preferences.vala:36
+msgid "Preferences"
+msgstr ""
+
+#: src/Preferences.vala:52
+msgid "Behavior"
+msgstr ""
+
+#: src/Preferences.vala:78 src/ReleaseNotes.vala:70
+msgid "Close"
+msgstr ""
+
+#: src/Preferences.vala:100
+msgid ""
+"<b>Classic</b>: Inserts single annotation item in center of visible canvas "
+"on toolbar button click.  Item is immediately selected."
+msgstr ""
+
+#: src/Preferences.vala:101
+msgid ""
+"<b>Single</b>: Inserts single annotation item after toolbar button selected "
+"and click/drag within canvas.  Item is immediately selected."
+msgstr ""
+
+#: src/Preferences.vala:102
+msgid ""
+"<b>Multiple</b>: Allows multiple annotation items to be inserted after "
+"toolbar button selected and click/drag within canvas.  Item is not selected "
+"after."
+msgstr ""
+
+#: src/Preferences.vala:104
+#, fuzzy
+msgid "Annotation item add mode"
+msgstr "標註指令"
+
+#: src/Preferences.vala:105
+#, fuzzy
+msgid "Classic"
+msgstr "自訂箭頭"
+
+#: src/Preferences.vala:105
+msgid "Single"
+msgstr ""
+
+#: src/Preferences.vala:105
+#, fuzzy
+msgid "Multiple"
+msgstr "多重輸入"
+
+#: src/Preferences.vala:109
+msgid "Show release notes on application startup after upgrading"
+msgstr ""
+
+#: src/ReleaseNotes.vala:36
+msgid "Release Notes"
+msgstr ""
+
+#: src/ReleaseNotes.vala:221
+#, c-format
+msgid "Release %s"
+msgstr ""
 
 #: src/Resizer.vala:191 src/StickerSet.vala:75
 msgid "Cancel"

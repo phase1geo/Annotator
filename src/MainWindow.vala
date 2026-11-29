@@ -53,12 +53,14 @@ public class MainWindow : Gtk.ApplicationWindow {
     { "action_zoom_actual",       do_zoom_actual },
     { "action_zoom_fit",          do_zoom_fit },
     { "action_shortcuts",         do_shortcuts },
+    { "action_release_notes",     do_release_notes },
     { "action_about",             do_about },
     { "action_contextual_menu",   do_contextual_menu },
     { "action_copy_to_clipboard", do_copy_to_clipboard },
     { "action_export",            do_export_current },
     { "action_print",             do_print },
-    { "action_emoji",             do_emoji }
+    { "action_emoji",             do_emoji },
+    { "action_prefs",             do_prefs }
   };
 
   private bool on_elementary = Gtk.Settings.get_default().gtk_icon_theme_name == "elementary";
@@ -165,6 +167,7 @@ public class MainWindow : Gtk.ApplicationWindow {
     app.set_accels_for_action( "win.action_copy_to_clipboard", { "<Control><Shift>c" } );
     app.set_accels_for_action( "win.action_export",          { "<Control>e" } );
     app.set_accels_for_action( "win.action_emoji",           { "<Control>slash" } );
+    app.set_accels_for_action( "win.action_prefs",           { "<Control>comma" } );
   }
 
   //-------------------------------------------------------------
@@ -235,10 +238,14 @@ public class MainWindow : Gtk.ApplicationWindow {
 
   }
 
+  //-------------------------------------------------------------
+  // Creates preferences, shortcuts, about menus and the like.
   private MenuButton create_preferences() {
 
     var sc_menu = new GLib.Menu();
+    sc_menu.append( _( "Preferences…" ),          "win.action_prefs" );
     sc_menu.append( _( "Shortcuts Cheatsheet…" ), "win.action_shortcuts" );
+    sc_menu.append( _( "Release Notes…" ),        "win.action_release_notes" );
 
     var about_menu = new GLib.Menu();
     about_menu.append( _( "About Annotator" ), "win.action_about" );
@@ -762,6 +769,13 @@ public class MainWindow : Gtk.ApplicationWindow {
   }
 
   //-------------------------------------------------------------
+  // Displays the last release notes.
+  private void do_release_notes() {
+    var releases = new ReleaseNotes( this );
+    releases.show_notes();
+  }
+
+  //-------------------------------------------------------------
   // Displays the about window.
   private void do_about() {
     var about_win = new About( this );
@@ -803,8 +817,17 @@ public class MainWindow : Gtk.ApplicationWindow {
     _editor.canvas.image.export_print();
   }
 
+  //-------------------------------------------------------------
+  // Inserts emoji in EDITING text item.
   private void do_emoji() {
     _editor.canvas.insert_emoji();
+  }
+
+  //-------------------------------------------------------------
+  // Displays the application preferences window.
+  private void do_prefs() {
+    var prefs = new Preferences( this );
+    prefs.present();
   }
 
   //-------------------------------------------------------------

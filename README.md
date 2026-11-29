@@ -75,6 +75,7 @@ You will need the following dependencies to build Annotator:
 - libxml2-dev
 - libarchive-dev
 - libwebp-dev
+- libwebkitgtk-6.0-dev
 
 To install Annotator from source, run `./app install`.
 
