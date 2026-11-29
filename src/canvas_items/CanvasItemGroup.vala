@@ -45,6 +45,7 @@ public class CanvasItemGroup : CanvasItem {
     // Add the items and update the stored bbox
     _group = new List<CanvasItem>();
     foreach( var item in items ) {
+      item.mode = CanvasItemMode.NONE;
       _group.append( item );
       canvas.items.remove_item( item );
       bbox.union( item.bbox );
@@ -140,6 +141,7 @@ public class CanvasItemGroup : CanvasItem {
 
   }
 
+  /*
   protected override void mode_changed( CanvasItemMode prev_mode ) {
     if( mode != CanvasItemMode.MOVING ) {
       foreach( var item in _group ) {
@@ -147,6 +149,7 @@ public class CanvasItemGroup : CanvasItem {
       }
     }
   }
+  */
 
   //-------------------------------------------------------------
   // Provides cursor to display when mouse cursor is hovering over

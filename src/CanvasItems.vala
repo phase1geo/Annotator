@@ -1622,6 +1622,7 @@ public class CanvasItems {
       insert_item( group, pos );
       _canvas.undo_buffer.add_item( new UndoItemGroup( group ) );
       _canvas.queue_draw();
+      selection_changed( group, "do-group" );
     }
   }
 
@@ -1646,8 +1647,8 @@ public class CanvasItems {
         var pos        = item_z_position( item );
         var group_item = (CanvasItemGroup)item;
         foreach( var grouped in group_item.group ) {
-          set_item_mode( grouped, CanvasItemMode.SELECTED, "do_ungroup" );
           insert_item( grouped, pos );
+          set_item_mode( grouped, CanvasItemMode.SELECTED, "do_ungroup" );
           pos++;
         }
         remove_item( group_item );
