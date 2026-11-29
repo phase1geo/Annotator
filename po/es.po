@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.annotator\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-23 09:57-0600\n"
+"POT-Creation-Date: 2026-11-28 19:45-0600\n"
 "PO-Revision-Date: 2020-12-27 19:30-0600\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -34,42 +34,42 @@ msgstr ""
 msgid "Flatpak Runtime: %s"
 msgstr ""
 
-#: src/Application.vala:49 src/exports/ExportEditable.vala:31
-#: src/MainWindow.vala:195 src/MainWindow.vala:432
+#: src/Application.vala:52 src/exports/ExportEditable.vala:31
+#: src/MainWindow.vala:198 src/MainWindow.vala:439
 msgid "Annotator"
 msgstr ""
 
-#: src/Application.vala:77
+#: src/Application.vala:87
 msgid ""
 "\n"
 "ERROR:  Unable to read image from standard input\n"
 msgstr ""
 
-#: src/Application.vala:82
+#: src/Application.vala:92
 msgid "Image paste error"
 msgstr ""
 
-#: src/Application.vala:82
+#: src/Application.vala:92
 msgid "Image does not exist on the clipboard"
 msgstr ""
 
-#: src/Application.vala:96
+#: src/Application.vala:106
 msgid "Opening file"
 msgstr ""
 
-#: src/Application.vala:114
+#: src/Application.vala:124
 msgid "Display version number."
 msgstr ""
 
-#: src/Application.vala:115
+#: src/Application.vala:125
 msgid "Annotate clipboard image."
 msgstr ""
 
-#: src/Application.vala:116
+#: src/Application.vala:126
 msgid "Take and annotate a screenshot."
 msgstr ""
 
-#: src/Application.vala:117
+#: src/Application.vala:127
 msgid "Uses image data from standard input"
 msgstr ""
 
@@ -89,7 +89,7 @@ msgstr ""
 msgid "Image to Clipboard"
 msgstr ""
 
-#: src/CanvasItemRotatable.vala:255
+#: src/CanvasItemRotatable.vala:280
 msgid "rotate item"
 msgstr ""
 
@@ -121,29 +121,29 @@ msgstr ""
 msgid "Points:"
 msgstr ""
 
-#: src/canvas_items/CanvasItemText.vala:116 src/CanvasItems.vala:127
+#: src/canvas_items/CanvasItemText.vala:101 src/CanvasItems.vala:127
 msgid "Text"
 msgstr ""
 
-#: src/canvas_items/CanvasItemText.vala:1038 src/CanvasItems.vala:1402
+#: src/canvas_items/CanvasItemText.vala:1031 src/CanvasItems.vala:1493
 #: src/FormatBar.vala:60
 msgid "Copy"
 msgstr ""
 
-#: src/canvas_items/CanvasItemText.vala:1041 src/CanvasItems.vala:1403
+#: src/canvas_items/CanvasItemText.vala:1034 src/CanvasItems.vala:1494
 #: src/FormatBar.vala:66
 msgid "Cut"
 msgstr ""
 
-#: src/canvas_items/CanvasItemText.vala:1045
+#: src/canvas_items/CanvasItemText.vala:1038
 msgid "Paste"
 msgstr ""
 
-#: src/canvas_items/CanvasItemText.vala:1050
+#: src/canvas_items/CanvasItemText.vala:1043
 msgid "Select All"
 msgstr ""
 
-#: src/canvas_items/CanvasItemText.vala:1055
+#: src/canvas_items/CanvasItemText.vala:1048
 msgid "Insert Emoji"
 msgstr ""
 
@@ -203,67 +203,67 @@ msgstr ""
 msgid "Image"
 msgstr ""
 
-#: src/CanvasItems.vala:529
+#: src/CanvasItems.vala:597
 msgid "Open Insertion Image"
 msgstr ""
 
-#: src/CanvasItems.vala:1315
+#: src/CanvasItems.vala:1411
 msgid "move items"
 msgstr ""
 
-#: src/CanvasItems.vala:1406
+#: src/CanvasItems.vala:1497
 msgid "Delete"
 msgstr ""
 
-#: src/CanvasItems.vala:1409
+#: src/CanvasItems.vala:1500
 msgid "Group"
 msgstr ""
 
-#: src/CanvasItems.vala:1410
+#: src/CanvasItems.vala:1501
 msgid "Ungroup"
 msgstr ""
 
-#: src/CanvasItems.vala:1414
+#: src/CanvasItems.vala:1505
 msgid "Send to Front"
 msgstr ""
 
-#: src/CanvasItems.vala:1415
+#: src/CanvasItems.vala:1506
 msgid "Send Forward"
 msgstr ""
 
-#: src/CanvasItems.vala:1416
+#: src/CanvasItems.vala:1507
 msgid "Send Backward"
 msgstr ""
 
-#: src/CanvasItems.vala:1417
+#: src/CanvasItems.vala:1508
 msgid "Send to Back"
 msgstr ""
 
-#: src/CanvasItems.vala:1421
+#: src/CanvasItems.vala:1512
 msgid "Save As Custom"
 msgstr ""
 
-#: src/CanvasItems.vala:1426
+#: src/CanvasItems.vala:1517
 msgid "Flatten"
 msgstr ""
 
-#: src/CanvasItems.vala:1577
+#: src/CanvasItems.vala:1668
 msgid "send to front"
 msgstr ""
 
-#: src/CanvasItems.vala:1591
+#: src/CanvasItems.vala:1682
 msgid "send forward"
 msgstr ""
 
-#: src/CanvasItems.vala:1605
+#: src/CanvasItems.vala:1696
 msgid "send backward"
 msgstr ""
 
-#: src/CanvasItems.vala:1619
+#: src/CanvasItems.vala:1710
 msgid "send to back"
 msgstr ""
 
-#: src/CanvasItem.vala:323
+#: src/CanvasItem.vala:408
 msgid "resize item"
 msgstr ""
 
@@ -287,19 +287,19 @@ msgstr ""
 msgid "Selection Tool"
 msgstr ""
 
-#: src/CanvasToolbar.vala:563
+#: src/CanvasToolbar.vala:564
 msgid "Crop Image"
 msgstr ""
 
-#: src/CanvasToolbar.vala:594 src/Resizer.vala:186
+#: src/CanvasToolbar.vala:595 src/Resizer.vala:186
 msgid "Resize Image"
 msgstr ""
 
-#: src/CanvasToolbar.vala:625
+#: src/CanvasToolbar.vala:626
 msgid "Pick Color To Clipboard"
 msgstr ""
 
-#: src/CanvasToolbar.vala:652
+#: src/CanvasToolbar.vala:653
 msgid ""
 "Drag To Create Image File\n"
 "\n"
@@ -387,68 +387,68 @@ msgid "Selected Blur Properties"
 msgstr ""
 
 #: src/CanvasToolButton.vala:332 src/CanvasToolButton.vala:339
-#: src/CanvasToolButton.vala:996
+#: src/CanvasToolButton.vala:994
 msgid "Font"
 msgstr ""
 
-#: src/CanvasToolButton.vala:448
+#: src/CanvasToolButton.vala:446
 msgid "Right-click for tool options"
 msgstr ""
 
-#: src/CanvasToolButton.vala:546
+#: src/CanvasToolButton.vala:544
 msgid "Border"
 msgstr ""
 
-#: src/CanvasToolButton.vala:564
+#: src/CanvasToolButton.vala:562
 msgid "Border Color"
 msgstr ""
 
-#: src/CanvasToolButton.vala:571 src/CanvasToolButton.vala:700
-#: src/CanvasToolButton.vala:910 src/CanvasToolButton.vala:1022
+#: src/CanvasToolButton.vala:569 src/CanvasToolButton.vala:698
+#: src/CanvasToolButton.vala:908 src/CanvasToolButton.vala:1020
 msgid "Choose Color"
 msgstr ""
 
-#: src/CanvasToolButton.vala:591
+#: src/CanvasToolButton.vala:589
 msgid "Border Width"
 msgstr ""
 
-#: src/CanvasToolButton.vala:633
+#: src/CanvasToolButton.vala:631
 msgid "Border Dash"
 msgstr ""
 
-#: src/CanvasToolButton.vala:694
+#: src/CanvasToolButton.vala:692
 msgid "Line Color"
 msgstr ""
 
-#: src/CanvasToolButton.vala:720
+#: src/CanvasToolButton.vala:718
 msgid "Line Width"
 msgstr ""
 
-#: src/CanvasToolButton.vala:762
+#: src/CanvasToolButton.vala:760
 msgid "Line Dash"
 msgstr ""
 
-#: src/CanvasToolButton.vala:882
+#: src/CanvasToolButton.vala:880
 msgid "Fill"
 msgstr ""
 
-#: src/CanvasToolButton.vala:900
+#: src/CanvasToolButton.vala:898
 msgid "Fill Color"
 msgstr ""
 
-#: src/CanvasToolButton.vala:943
+#: src/CanvasToolButton.vala:941
 msgid "Alpha"
 msgstr ""
 
-#: src/CanvasToolButton.vala:970
+#: src/CanvasToolButton.vala:968
 msgid "Outline"
 msgstr ""
 
-#: src/CanvasToolButton.vala:1002
+#: src/CanvasToolButton.vala:1000
 msgid "Select Font"
 msgstr ""
 
-#: src/CanvasToolButton.vala:1016
+#: src/CanvasToolButton.vala:1014
 msgid "Font Color"
 msgstr ""
 
@@ -601,93 +601,161 @@ msgstr ""
 msgid "Clear all formatting"
 msgstr ""
 
-#: src/MainWindow.vala:200
+#: src/MainWindow.vala:203
 msgid "Open Image"
 msgstr ""
 
-#: src/MainWindow.vala:206
+#: src/MainWindow.vala:209
 msgid "Take Screenshot"
 msgstr ""
 
-#: src/MainWindow.vala:214 src/StickerSet.vala:307 src/UndoBuffer.vala:91
+#: src/MainWindow.vala:217 src/StickerSet.vala:307 src/UndoBuffer.vala:91
 msgid "Undo"
 msgstr ""
 
-#: src/MainWindow.vala:221 src/StickerSet.vala:308 src/UndoBuffer.vala:98
+#: src/MainWindow.vala:224 src/StickerSet.vala:308 src/UndoBuffer.vala:98
 msgid "Redo"
 msgstr ""
 
-#: src/MainWindow.vala:241
+#: src/MainWindow.vala:246
+msgid "Preferences…"
+msgstr ""
+
+#: src/MainWindow.vala:247
 msgid "Shortcuts Cheatsheet…"
 msgstr ""
 
-#: src/MainWindow.vala:244
+#: src/MainWindow.vala:248
+msgid "Release Notes…"
+msgstr ""
+
+#: src/MainWindow.vala:251
 msgid "About Annotator"
 msgstr ""
 
-#: src/MainWindow.vala:253
+#: src/MainWindow.vala:260
 msgid "Properties"
 msgstr ""
 
-#: src/MainWindow.vala:275
+#: src/MainWindow.vala:282
 msgid "Copy To Clipboard"
 msgstr ""
 
-#: src/MainWindow.vala:276
+#: src/MainWindow.vala:283
 msgid "Print…"
 msgstr ""
 
-#: src/MainWindow.vala:295
+#: src/MainWindow.vala:302
 msgid "Export Image"
 msgstr ""
 
-#: src/MainWindow.vala:323
+#: src/MainWindow.vala:330
 msgid "Zoom to Fit Window"
 msgstr ""
 
-#: src/MainWindow.vala:331 src/MainWindow.vala:823
+#: src/MainWindow.vala:338 src/MainWindow.vala:846
 #, c-format
 msgid "Zoom (%d%%)"
 msgstr ""
 
-#: src/MainWindow.vala:343
+#: src/MainWindow.vala:350
 msgid "Welcome to Annotator"
 msgstr ""
 
-#: src/MainWindow.vala:345
+#: src/MainWindow.vala:352
 msgid "Let's get started annotating an image"
 msgstr ""
 
-#: src/MainWindow.vala:372
+#: src/MainWindow.vala:379
 msgid "Open Image From File"
 msgstr ""
 
-#: src/MainWindow.vala:372
+#: src/MainWindow.vala:379
 msgid "Open a PNG, JPEG, TIFF, BMP or Annotator file"
 msgstr ""
 
-#: src/MainWindow.vala:375
+#: src/MainWindow.vala:382
 msgid "Paste Image From Clipboard"
 msgstr ""
 
-#: src/MainWindow.vala:375
+#: src/MainWindow.vala:382
 msgid "Open an image from the clipboard"
 msgstr ""
 
-#: src/MainWindow.vala:378
+#: src/MainWindow.vala:385
 msgid "Take A Screenshot"
 msgstr ""
 
-#: src/MainWindow.vala:378
+#: src/MainWindow.vala:385
 msgid "Open an image from a screenshot"
 msgstr ""
 
-#: src/MainWindow.vala:439
+#: src/MainWindow.vala:446
 msgid "All Loadable Formats"
 msgstr ""
 
-#: src/MainWindow.vala:462
+#: src/MainWindow.vala:469
 msgid "Open Image File"
+msgstr ""
+
+#: src/Preferences.vala:36
+msgid "Preferences"
+msgstr ""
+
+#: src/Preferences.vala:52
+msgid "Behavior"
+msgstr ""
+
+#: src/Preferences.vala:78 src/ReleaseNotes.vala:70
+msgid "Close"
+msgstr ""
+
+#: src/Preferences.vala:100
+msgid ""
+"<b>Classic</b>: Inserts single annotation item in center of visible canvas "
+"on toolbar button click.  Item is immediately selected."
+msgstr ""
+
+#: src/Preferences.vala:101
+msgid ""
+"<b>Single</b>: Inserts single annotation item after toolbar button selected "
+"and click/drag within canvas.  Item is immediately selected."
+msgstr ""
+
+#: src/Preferences.vala:102
+msgid ""
+"<b>Multiple</b>: Allows multiple annotation items to be inserted after "
+"toolbar button selected and click/drag within canvas.  Item is not selected "
+"after."
+msgstr ""
+
+#: src/Preferences.vala:104
+msgid "Annotation item add mode"
+msgstr ""
+
+#: src/Preferences.vala:105
+msgid "Classic"
+msgstr ""
+
+#: src/Preferences.vala:105
+msgid "Single"
+msgstr ""
+
+#: src/Preferences.vala:105
+msgid "Multiple"
+msgstr ""
+
+#: src/Preferences.vala:109
+msgid "Show release notes on application startup after upgrading"
+msgstr ""
+
+#: src/ReleaseNotes.vala:36
+msgid "Release Notes"
+msgstr ""
+
+#: src/ReleaseNotes.vala:221
+#, c-format
+msgid "Release %s"
 msgstr ""
 
 #: src/Resizer.vala:191 src/StickerSet.vala:75

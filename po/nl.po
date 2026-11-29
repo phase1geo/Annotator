@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.annotator\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-23 09:57-0600\n"
+"POT-Creation-Date: 2026-11-28 19:45-0600\n"
 "PO-Revision-Date: 2021-09-30 18:25+0200\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
 "Language-Team: \n"
@@ -36,12 +36,12 @@ msgstr ""
 msgid "Flatpak Runtime: %s"
 msgstr ""
 
-#: src/Application.vala:49 src/exports/ExportEditable.vala:31
-#: src/MainWindow.vala:195 src/MainWindow.vala:432
+#: src/Application.vala:52 src/exports/ExportEditable.vala:31
+#: src/MainWindow.vala:198 src/MainWindow.vala:439
 msgid "Annotator"
 msgstr "Aantekeningen"
 
-#: src/Application.vala:77
+#: src/Application.vala:87
 msgid ""
 "\n"
 "ERROR:  Unable to read image from standard input\n"
@@ -49,32 +49,32 @@ msgstr ""
 "\n"
 "FOUTMELDING:  de afbeelding kan niet worden ingelezen\n"
 
-#: src/Application.vala:82
+#: src/Application.vala:92
 msgid "Image paste error"
 msgstr ""
 
-#: src/Application.vala:82
+#: src/Application.vala:92
 #, fuzzy
 msgid "Image does not exist on the clipboard"
 msgstr "Open een afbeelding van het klembord"
 
-#: src/Application.vala:96
+#: src/Application.vala:106
 msgid "Opening file"
 msgstr "Bestand openen"
 
-#: src/Application.vala:114
+#: src/Application.vala:124
 msgid "Display version number."
 msgstr "Toon het versienummer."
 
-#: src/Application.vala:115
+#: src/Application.vala:125
 msgid "Annotate clipboard image."
 msgstr "Voorzie een klembordafbeelding van een aantekening."
 
-#: src/Application.vala:116
+#: src/Application.vala:126
 msgid "Take and annotate a screenshot."
 msgstr "Maak een schermfoto en aantekening."
 
-#: src/Application.vala:117
+#: src/Application.vala:127
 msgid "Uses image data from standard input"
 msgstr "Gebruikt afbeeldingsgegevens uit de standaardinvoer"
 
@@ -96,7 +96,7 @@ msgstr "Afbeelding bijsnijden"
 msgid "Image to Clipboard"
 msgstr "Afbeelding laden van klembord"
 
-#: src/CanvasItemRotatable.vala:255
+#: src/CanvasItemRotatable.vala:280
 #, fuzzy
 msgid "rotate item"
 msgstr "Items verplaatsen"
@@ -129,29 +129,29 @@ msgstr "Reeksnummer:"
 msgid "Points:"
 msgstr "Punten:"
 
-#: src/canvas_items/CanvasItemText.vala:116 src/CanvasItems.vala:127
+#: src/canvas_items/CanvasItemText.vala:101 src/CanvasItems.vala:127
 msgid "Text"
 msgstr "Tekst"
 
-#: src/canvas_items/CanvasItemText.vala:1038 src/CanvasItems.vala:1402
+#: src/canvas_items/CanvasItemText.vala:1031 src/CanvasItems.vala:1493
 #: src/FormatBar.vala:60
 msgid "Copy"
 msgstr "Kopiëren"
 
-#: src/canvas_items/CanvasItemText.vala:1041 src/CanvasItems.vala:1403
+#: src/canvas_items/CanvasItemText.vala:1034 src/CanvasItems.vala:1494
 #: src/FormatBar.vala:66
 msgid "Cut"
 msgstr "Knippen"
 
-#: src/canvas_items/CanvasItemText.vala:1045
+#: src/canvas_items/CanvasItemText.vala:1038
 msgid "Paste"
 msgstr "Plakken"
 
-#: src/canvas_items/CanvasItemText.vala:1050
+#: src/canvas_items/CanvasItemText.vala:1043
 msgid "Select All"
 msgstr "Alles selecteren"
 
-#: src/canvas_items/CanvasItemText.vala:1055
+#: src/canvas_items/CanvasItemText.vala:1048
 msgid "Insert Emoji"
 msgstr "Emoji invoegen"
 
@@ -214,73 +214,73 @@ msgstr "Sticker"
 msgid "Image"
 msgstr "Afbeelding bijsnijden"
 
-#: src/CanvasItems.vala:529
+#: src/CanvasItems.vala:597
 #, fuzzy
 msgid "Open Insertion Image"
 msgstr "Afbeelding openen"
 
-#: src/CanvasItems.vala:1315
+#: src/CanvasItems.vala:1411
 msgid "move items"
 msgstr "Items verplaatsen"
 
-#: src/CanvasItems.vala:1406
+#: src/CanvasItems.vala:1497
 msgid "Delete"
 msgstr "Verwijderen"
 
-#: src/CanvasItems.vala:1409
+#: src/CanvasItems.vala:1500
 msgid "Group"
 msgstr ""
 
-#: src/CanvasItems.vala:1410
+#: src/CanvasItems.vala:1501
 msgid "Ungroup"
 msgstr ""
 
-#: src/CanvasItems.vala:1414
+#: src/CanvasItems.vala:1505
 msgid "Send to Front"
 msgstr "Tonen op voorgrond"
 
-#: src/CanvasItems.vala:1415
+#: src/CanvasItems.vala:1506
 msgid "Send Forward"
 msgstr ""
 
-#: src/CanvasItems.vala:1416
+#: src/CanvasItems.vala:1507
 #, fuzzy
 msgid "Send Backward"
 msgstr "Tonen op achtergrond"
 
-#: src/CanvasItems.vala:1417
+#: src/CanvasItems.vala:1508
 msgid "Send to Back"
 msgstr "Tonen op achtergrond"
 
-#: src/CanvasItems.vala:1421
+#: src/CanvasItems.vala:1512
 msgid "Save As Custom"
 msgstr "Opslaan als aangepast"
 
-#: src/CanvasItems.vala:1426
+#: src/CanvasItems.vala:1517
 msgid "Flatten"
 msgstr ""
 
-#: src/CanvasItems.vala:1577
+#: src/CanvasItems.vala:1668
 #, fuzzy
 msgid "send to front"
 msgstr "Tonen op voorgrond"
 
-#: src/CanvasItems.vala:1591
+#: src/CanvasItems.vala:1682
 #, fuzzy
 msgid "send forward"
 msgstr "Tonen op achtergrond"
 
-#: src/CanvasItems.vala:1605
+#: src/CanvasItems.vala:1696
 #, fuzzy
 msgid "send backward"
 msgstr "Tonen op achtergrond"
 
-#: src/CanvasItems.vala:1619
+#: src/CanvasItems.vala:1710
 #, fuzzy
 msgid "send to back"
 msgstr "Tonen op achtergrond"
 
-#: src/CanvasItem.vala:323
+#: src/CanvasItem.vala:408
 msgid "resize item"
 msgstr "Grootte aanpassen"
 
@@ -305,20 +305,20 @@ msgstr "Aangepaste vormen"
 msgid "Selection Tool"
 msgstr "Selectie"
 
-#: src/CanvasToolbar.vala:563
+#: src/CanvasToolbar.vala:564
 msgid "Crop Image"
 msgstr "Afbeelding bijsnijden"
 
-#: src/CanvasToolbar.vala:594 src/Resizer.vala:186
+#: src/CanvasToolbar.vala:595 src/Resizer.vala:186
 msgid "Resize Image"
 msgstr "Afbeeldingsgrootte aanpassen"
 
-#: src/CanvasToolbar.vala:625
+#: src/CanvasToolbar.vala:626
 #, fuzzy
 msgid "Pick Color To Clipboard"
 msgstr "Kopiëren naar klembord"
 
-#: src/CanvasToolbar.vala:652
+#: src/CanvasToolbar.vala:653
 msgid ""
 "Drag To Create Image File\n"
 "\n"
@@ -422,79 +422,79 @@ msgid "Selected Blur Properties"
 msgstr "Lettertype-eigenschappen"
 
 #: src/CanvasToolButton.vala:332 src/CanvasToolButton.vala:339
-#: src/CanvasToolButton.vala:996
+#: src/CanvasToolButton.vala:994
 #, fuzzy
 msgid "Font"
 msgstr "Lettertype:"
 
-#: src/CanvasToolButton.vala:448
+#: src/CanvasToolButton.vala:446
 msgid "Right-click for tool options"
 msgstr ""
 
-#: src/CanvasToolButton.vala:546
+#: src/CanvasToolButton.vala:544
 #, fuzzy
 msgid "Border"
 msgstr "Vormkader"
 
-#: src/CanvasToolButton.vala:564
+#: src/CanvasToolButton.vala:562
 #, fuzzy
 msgid "Border Color"
 msgstr "Itemkleur"
 
-#: src/CanvasToolButton.vala:571 src/CanvasToolButton.vala:700
-#: src/CanvasToolButton.vala:910 src/CanvasToolButton.vala:1022
+#: src/CanvasToolButton.vala:569 src/CanvasToolButton.vala:698
+#: src/CanvasToolButton.vala:908 src/CanvasToolButton.vala:1020
 #, fuzzy
 msgid "Choose Color"
 msgstr "Vormkleur"
 
-#: src/CanvasToolButton.vala:591
+#: src/CanvasToolButton.vala:589
 msgid "Border Width"
 msgstr "Kaderbreedte"
 
-#: src/CanvasToolButton.vala:633
+#: src/CanvasToolButton.vala:631
 #, fuzzy
 msgid "Border Dash"
 msgstr "Kaderbreedte"
 
-#: src/CanvasToolButton.vala:694
+#: src/CanvasToolButton.vala:692
 #, fuzzy
 msgid "Line Color"
 msgstr "Itemkleur"
 
-#: src/CanvasToolButton.vala:720
+#: src/CanvasToolButton.vala:718
 #, fuzzy
 msgid "Line Width"
 msgstr "Kaderbreedte"
 
-#: src/CanvasToolButton.vala:762
+#: src/CanvasToolButton.vala:760
 #, fuzzy
 msgid "Line Dash"
 msgstr "Lijn"
 
-#: src/CanvasToolButton.vala:882
+#: src/CanvasToolButton.vala:880
 msgid "Fill"
 msgstr ""
 
-#: src/CanvasToolButton.vala:900
+#: src/CanvasToolButton.vala:898
 #, fuzzy
 msgid "Fill Color"
 msgstr "Itemkleur"
 
-#: src/CanvasToolButton.vala:943
+#: src/CanvasToolButton.vala:941
 msgid "Alpha"
 msgstr ""
 
-#: src/CanvasToolButton.vala:970
+#: src/CanvasToolButton.vala:968
 #, fuzzy
 msgid "Outline"
 msgstr "Ovaal met contour"
 
-#: src/CanvasToolButton.vala:1002
+#: src/CanvasToolButton.vala:1000
 #, fuzzy
 msgid "Select Font"
 msgstr "Selectie"
 
-#: src/CanvasToolButton.vala:1016
+#: src/CanvasToolButton.vala:1014
 #, fuzzy
 msgid "Font Color"
 msgstr "Lettertypekleur toepassen"
@@ -653,99 +653,169 @@ msgstr "Lettertypekleur aanpassen"
 msgid "Clear all formatting"
 msgstr "Alle opmaak wissen"
 
-#: src/MainWindow.vala:200
+#: src/MainWindow.vala:203
 msgid "Open Image"
 msgstr "Afbeelding openen"
 
-#: src/MainWindow.vala:206
+#: src/MainWindow.vala:209
 #, fuzzy
 msgid "Take Screenshot"
 msgstr "Schermfoto maken"
 
-#: src/MainWindow.vala:214 src/StickerSet.vala:307 src/UndoBuffer.vala:91
+#: src/MainWindow.vala:217 src/StickerSet.vala:307 src/UndoBuffer.vala:91
 msgid "Undo"
 msgstr "Ongedaan maken"
 
-#: src/MainWindow.vala:221 src/StickerSet.vala:308 src/UndoBuffer.vala:98
+#: src/MainWindow.vala:224 src/StickerSet.vala:308 src/UndoBuffer.vala:98
 msgid "Redo"
 msgstr "Opnieuw uitvoeren"
 
-#: src/MainWindow.vala:241
+#: src/MainWindow.vala:246
+msgid "Preferences…"
+msgstr ""
+
+#: src/MainWindow.vala:247
 #, fuzzy
 msgid "Shortcuts Cheatsheet…"
 msgstr "Sneltoetsoverzicht"
 
-#: src/MainWindow.vala:244
+#: src/MainWindow.vala:248
+msgid "Release Notes…"
+msgstr ""
+
+#: src/MainWindow.vala:251
 #, fuzzy
 msgid "About Annotator"
 msgstr "Aantekeningen"
 
-#: src/MainWindow.vala:253
+#: src/MainWindow.vala:260
 msgid "Properties"
 msgstr "Eigenschappen"
 
-#: src/MainWindow.vala:275
+#: src/MainWindow.vala:282
 msgid "Copy To Clipboard"
 msgstr "Kopiëren naar klembord"
 
-#: src/MainWindow.vala:276
+#: src/MainWindow.vala:283
 msgid "Print…"
 msgstr "Afdrukken…"
 
-#: src/MainWindow.vala:295
+#: src/MainWindow.vala:302
 msgid "Export Image"
 msgstr "Afbeelding exporteren"
 
-#: src/MainWindow.vala:323
+#: src/MainWindow.vala:330
 msgid "Zoom to Fit Window"
 msgstr "Passend zoomen"
 
-#: src/MainWindow.vala:331 src/MainWindow.vala:823
+#: src/MainWindow.vala:338 src/MainWindow.vala:846
 #, c-format
 msgid "Zoom (%d%%)"
 msgstr "Zoomen (%d%%)"
 
-#: src/MainWindow.vala:343
+#: src/MainWindow.vala:350
 msgid "Welcome to Annotator"
 msgstr "Welkom bij Aantekeningen"
 
-#: src/MainWindow.vala:345
+#: src/MainWindow.vala:352
 msgid "Let's get started annotating an image"
 msgstr "Tijd om aan de slag te gaan"
 
-#: src/MainWindow.vala:372
+#: src/MainWindow.vala:379
 msgid "Open Image From File"
 msgstr "Afbeelding laden uit bestand"
 
-#: src/MainWindow.vala:372
+#: src/MainWindow.vala:379
 #, fuzzy
 msgid "Open a PNG, JPEG, TIFF, BMP or Annotator file"
 msgstr "Open een png-, jpeg-, tiff- of bmp-bestand"
 
-#: src/MainWindow.vala:375
+#: src/MainWindow.vala:382
 msgid "Paste Image From Clipboard"
 msgstr "Afbeelding laden van klembord"
 
-#: src/MainWindow.vala:375
+#: src/MainWindow.vala:382
 msgid "Open an image from the clipboard"
 msgstr "Open een afbeelding van het klembord"
 
-#: src/MainWindow.vala:378
+#: src/MainWindow.vala:385
 msgid "Take A Screenshot"
 msgstr "Schermfoto maken"
 
-#: src/MainWindow.vala:378
+#: src/MainWindow.vala:385
 msgid "Open an image from a screenshot"
 msgstr "Open een schermfoto"
 
-#: src/MainWindow.vala:439
+#: src/MainWindow.vala:446
 #, fuzzy
 msgid "All Loadable Formats"
 msgstr "Alle afbeeldingen  (*)"
 
-#: src/MainWindow.vala:462
+#: src/MainWindow.vala:469
 msgid "Open Image File"
 msgstr "Afbeeldingsbestand openen"
+
+#: src/Preferences.vala:36
+msgid "Preferences"
+msgstr ""
+
+#: src/Preferences.vala:52
+msgid "Behavior"
+msgstr ""
+
+#: src/Preferences.vala:78 src/ReleaseNotes.vala:70
+msgid "Close"
+msgstr ""
+
+#: src/Preferences.vala:100
+msgid ""
+"<b>Classic</b>: Inserts single annotation item in center of visible canvas "
+"on toolbar button click.  Item is immediately selected."
+msgstr ""
+
+#: src/Preferences.vala:101
+msgid ""
+"<b>Single</b>: Inserts single annotation item after toolbar button selected "
+"and click/drag within canvas.  Item is immediately selected."
+msgstr ""
+
+#: src/Preferences.vala:102
+msgid ""
+"<b>Multiple</b>: Allows multiple annotation items to be inserted after "
+"toolbar button selected and click/drag within canvas.  Item is not selected "
+"after."
+msgstr ""
+
+#: src/Preferences.vala:104
+#, fuzzy
+msgid "Annotation item add mode"
+msgstr "Aantekeningsopdrachten"
+
+#: src/Preferences.vala:105
+#, fuzzy
+msgid "Classic"
+msgstr "Aangepaste pijlen"
+
+#: src/Preferences.vala:105
+msgid "Single"
+msgstr ""
+
+#: src/Preferences.vala:105
+msgid "Multiple"
+msgstr ""
+
+#: src/Preferences.vala:109
+msgid "Show release notes on application startup after upgrading"
+msgstr ""
+
+#: src/ReleaseNotes.vala:36
+msgid "Release Notes"
+msgstr ""
+
+#: src/ReleaseNotes.vala:221
+#, c-format
+msgid "Release %s"
+msgstr ""
 
 #: src/Resizer.vala:191 src/StickerSet.vala:75
 msgid "Cancel"

@@ -159,6 +159,7 @@
           <li>Added support for moving items forward/backward by one in their Z-position.</li>
           <li>Added keyboard shortcuts for selecting/deselecting all annotation items.</li>
           <li>Added support for flattening annotation items to the background image.</li>
+          <li>Added release notes output.</li>
         </ul>
         <p>Changes</p>
         <p xml:lang="zh_TW">變更</p>

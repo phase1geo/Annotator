@@ -25,6 +25,8 @@ src/exports/ExportWebP.vala
 src/Exports.vala
 src/FormatBar.vala
 src/MainWindow.vala
+src/Preferences.vala
+src/ReleaseNotes.vala
 src/Resizer.vala
 src/ScreenshotBackend.vala
 src/StickerSet.vala
