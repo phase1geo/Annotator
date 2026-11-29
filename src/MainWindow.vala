@@ -53,6 +53,7 @@ public class MainWindow : Gtk.ApplicationWindow {
     { "action_zoom_actual",       do_zoom_actual },
     { "action_zoom_fit",          do_zoom_fit },
     { "action_shortcuts",         do_shortcuts },
+    { "action_release_notes",     do_release_notes },
     { "action_about",             do_about },
     { "action_contextual_menu",   do_contextual_menu },
     { "action_copy_to_clipboard", do_copy_to_clipboard },
@@ -237,11 +238,14 @@ public class MainWindow : Gtk.ApplicationWindow {
 
   }
 
+  //-------------------------------------------------------------
+  // Creates preferences, shortcuts, about menus and the like.
   private MenuButton create_preferences() {
 
     var sc_menu = new GLib.Menu();
     sc_menu.append( _( "Preferences…" ),          "win.action_prefs" );
     sc_menu.append( _( "Shortcuts Cheatsheet…" ), "win.action_shortcuts" );
+    sc_menu.append( _( "Release Notes…" ),        "win.action_release_notes" );
 
     var about_menu = new GLib.Menu();
     about_menu.append( _( "About Annotator" ), "win.action_about" );
@@ -762,6 +766,13 @@ public class MainWindow : Gtk.ApplicationWindow {
 
     win.show();
 
+  }
+
+  //-------------------------------------------------------------
+  // Displays the last release notes.
+  private void do_release_notes() {
+    var releases = new ReleaseNotes( this );
+    releases.show_notes();
   }
 
   //-------------------------------------------------------------

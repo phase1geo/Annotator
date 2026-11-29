@@ -25,20 +25,23 @@ using GLib;
 
 public class Annotator : Gtk.Application {
 
-  private static bool       show_version  = false;
-  private        MainWindow appwin;
+  public const string static_version      = "3.0.0";
+  public const bool   force_startup_notes = false;
 
+  private static bool       show_version   = false;
   public  static GLib.Settings settings;
-  public  static bool          use_clipboard     = false;
-  public  static bool          take_screenshot   = false;
-  public  static bool          std_input         = false;
+  public  static bool          use_clipboard       = false;
+  public  static bool          take_screenshot     = false;
+  public  static bool          std_input           = false;
+
+  private MainWindow appwin;
 
   public Annotator () {
 
     Object(
       application_id: "io.github.phase1geo.annotator",
       flags: ApplicationFlags.HANDLES_OPEN,
-      version: "3.0.0"
+      version: static_version
     );
 
     Intl.setlocale( LocaleCategory.ALL, "" );
@@ -70,6 +73,13 @@ public class Annotator : Gtk.Application {
 
     // Create the main window
     appwin = new MainWindow( this );
+ 
+    // Show the release notes after an upgrade, if necessary
+    Idle.add(() => {
+      var release_notes = new ReleaseNotes( appwin );
+      release_notes.startup();
+      return( false );
+    });
 
     // Attempt to paste from the clipboard
     if( std_input ) {

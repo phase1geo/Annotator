@@ -2,6 +2,7 @@
 <gresources>
     <gresource prefix="/io/github/phase1geo/annotator">
         <file alias="annotator-logo.svg" compressed="true">images/io.github.phase1geo.annotator.svg</file>
+        <file alias="appdata.xml">io.github.phase1geo.annotator.appdata.xml.in</file>
     </gresource>
     <gresource prefix="/io/github/phase1geo/annotator/css">
         <file alias="style.css" compressed="true">css/style.css</file>

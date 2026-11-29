@@ -59,6 +59,7 @@ dependencies = [
     dependency('pangocairo'),
     dependency('libarchive'),
     dependency('libwebp'),
+    dependency('webkitgtk-6.0'),
     math_dep
 ]
 

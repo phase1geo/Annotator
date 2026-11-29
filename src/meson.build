@@ -27,6 +27,7 @@ sources += files(
     'FormattedText.vala',
     'MainWindow.vala',
     'Preferences.vala',
+    'ReleaseNotes.vala',
     'Resizer.vala',
     'SettingsUpdater.vala',
     'StickerSet.vala',

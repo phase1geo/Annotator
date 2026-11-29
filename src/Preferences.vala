@@ -25,13 +25,6 @@ using Gdk;
 public class Preferences : Granite.Dialog {
 
   private MainWindow _win;
-  /*
-  private MenuButton _theme_mb;
-  private string     _shortcut_inst_start_str;
-  private string     _shortcut_inst_edit_str;
-  private Label      _shortcut_instructions;
-  private MenuButton _style_menu;
-  */
 
   private signal void tab_switched( string tab_name );
 
@@ -104,8 +97,17 @@ public class Preferences : Granite.Dialog {
     };
     var row = 0;
 
+    var classic  = _( "<b>Classic</b>: Inserts single annotation item in center of visible canvas on toolbar button click.  Item is immediately selected." );
+    var single   = _( "<b>Single</b>: Inserts single annotation item after toolbar button selected and click/drag within canvas.  Item is immediately selected." );
+    var multiple = _( "<b>Multiple</b>: Allows multiple annotation items to be inserted after toolbar button selected and click/drag within canvas.  Item is not selected after." ); 
+
     grid.attach( make_label( _( "Annotation item add mode" ) ), 0, row );
-    grid.attach( make_enum( "add-mode", { "classic", "single", "multi" } ), 1, row );
+    grid.attach( make_enum( "add-mode", { _( "Classic" ), _( "Single" ), _( "Multiple" ) } ), 1, row );
+    grid.attach( make_info( string.joinv( "\n", { classic, single, multiple } ) ), 2, row );
+    row++;
+
+    grid.attach( make_label( _( "Show release notes on application startup after upgrading" ) ), 0, row );
+    grid.attach( make_switch( "upgrade-release-notes" ), 1, row );
     row++;
 
     tab_switched.connect((tab_name) => {
@@ -412,8 +414,8 @@ public class Preferences : Granite.Dialog {
   // Creates an information image.
   private Image make_info( string detail ) {
     var w = new Image.from_icon_name( "dialog-information-symbolic" ) {
-      halign       = Align.START,
-      tooltip_text = detail
+      halign         = Align.START,
+      tooltip_markup = detail
     };
     return( w );
   }
