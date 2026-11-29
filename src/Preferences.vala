@@ -103,7 +103,7 @@ public class Preferences : Granite.Dialog {
 
     grid.attach( make_label( _( "Annotation item add mode" ) ), 0, row );
     grid.attach( make_enum( "add-mode", { _( "Classic" ), _( "Single" ), _( "Multiple" ) } ), 1, row );
-    grid.attach( make_info( string.joinv( "\n", { classic, single, multiple } ) ), 2, row );
+    grid.attach( make_info( string.joinv( "\n\n", { classic, single, multiple } ) ), 2, row );
     row++;
 
     grid.attach( make_label( _( "Show release notes on application startup after upgrading" ) ), 0, row );
