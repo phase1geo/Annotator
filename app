@@ -26,7 +26,7 @@ function test {
     initialize 0
 
     export DISPLAY=:0
-    ./io.github.phase1geo.annotator --run-tests
+    ./annotator-regress
     result=$?
 
     export DISPLAY=":0.0"
@@ -103,10 +103,6 @@ case $1 in
     ;;
 "test")
     test
-    ;;
-"test-run")
-    test
-    ./io.github.phase1geo.annotator "${@:2}"
     ;;
 "uninstall")
     initialize 0

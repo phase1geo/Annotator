@@ -63,6 +63,22 @@ dependencies = [
     math_dep
 ]
 
+subdir('tests')
+
+test_executable = executable(
+  'annotator-regress',
+  test_vala_sources,
+  files(
+    # Add files here
+  ),
+  dependencies: dependencies,
+)
+
+test(
+  'annotator-regress',
+  test_executable,
+)
+
 e = executable('io.github.phase1geo.annotator',
     sources,
     config_file,
