@@ -251,7 +251,7 @@ public class CanvasItems {
     }
     set {
       if( value != CanvasTool.SELECTOR ) {
-        clear_selection( "current-tool" );
+        clear_selection();
       }
       _current_tool = value;
       if( add_mode == CanvasToolAddMode.CLASSIC ) {
@@ -327,15 +327,17 @@ public class CanvasItems {
     // stdout.printf( "Setting item %s (%p), mode: %s to mode: %s\n", item.itype.to_string(), item, item.mode.to_string(), mode.to_string() );
     switch( mode ) {
       case CanvasItemMode.CURRENT :
-        clear_selection( "set-item-mode" );
+        clear_selection();
         item.mode = mode;
         _active = item;
+        selection_changed( item, "set-item-mode A" );
         break;
       case CanvasItemMode.SELECTED :
         var selected = get_selected_items();
         if( selected.length() == 0 ) {
           item.mode = CanvasItemMode.CURRENT;
           _active = item;
+          selection_changed( item, "set-item-mode B" );
         } else if( (_active == null) || (_active != item) ) {
           item.mode = mode;
           if( _active != null ) {
@@ -349,9 +351,11 @@ public class CanvasItems {
         var selected = get_selected_items();
         if( selected.length() == 0 ) {
           _active = null;
+          selection_changed( null, "set-item-mode C" );
         } else if( selected.length() == 1 ) {
           _active = selected.nth_data( 0 );
           _active.mode = CanvasItemMode.CURRENT;
+          selection_changed( selected.nth_data( 0 ), "set-item-mode D" );
         }
         break;
       // DRAWING, EDITING, ROTATING, MOVING, RESIZING
@@ -546,7 +550,6 @@ public class CanvasItems {
       set_item_mode( item, ((sel_index != -1) ? CanvasItemMode.RESIZING : CanvasItemMode.CURRENT), "add-item B" );
       _selector_index = sel_index;
     }
-    selection_changed( item, "add_item" );
     _canvas.grab_focus();
     if( undo ) {
       _canvas.undo_buffer.add_item( new UndoItemAdd( item, (int)(_items.length() - 1) ) );
@@ -757,12 +760,12 @@ public class CanvasItems {
 
   //-------------------------------------------------------------
   // Clears the currently selected items
-  public bool clear_selection( string msg ) {
+  public bool clear_selection() {
     var retval = false;
     _selector_index = -1;
     foreach( CanvasItem item in _items ) {
       retval |= (item.mode != CanvasItemMode.NONE);
-      set_item_mode( item, CanvasItemMode.NONE, "%s/clear-selection".printf( msg ) );
+      set_item_mode( item, CanvasItemMode.NONE, "clear-selection" );
     }
     if( retval ) {
       _canvas.queue_draw();
@@ -908,7 +911,7 @@ public class CanvasItems {
       if( in_edit_mode() ) {
         return( handle_cursor( control, shift, Key.A ) );
       } else if( control ) {
-        clear_selection( "key-pressed" );
+        clear_selection();
         return( true );
       }
     }
@@ -1005,7 +1008,7 @@ public class CanvasItems {
       return( true );
     } else {
       _canvas.editor.set_toolbar_tool( CanvasTool.SELECTOR );
-      return( clear_selection( "escape" ) );
+      return( clear_selection() );
     }
   }
 
@@ -1208,7 +1211,7 @@ public class CanvasItems {
       foreach( CanvasItem item in _items ) {
         if( item.is_within( x, y ) ) {
           if( (item.mode == CanvasItemMode.NONE) && !shift_set ) {
-            clear_selection( "pressed A" );
+            clear_selection();
           }
           if( in_edit_mode() ) {
             var text = get_active_text();
@@ -1228,10 +1231,8 @@ public class CanvasItems {
               case 1 :
                 if( shift_set ) {
                   set_item_mode( item, (item.mode.selected() ? CanvasItemMode.NONE : CanvasItemMode.SELECTED), "pressed C" );
-                  selection_changed( item, "cursor-pressed-1" );
                 } else if( item.mode == CanvasItemMode.NONE ) {
                   set_item_mode( item, CanvasItemMode.CURRENT, "pressed D" );
-                  selection_changed( item, "cursor-pressed-2" );
                 } else if( item.mode.selected() ) {
                   var selected = get_selected_items();
                   foreach( var sel_item in selected ) {
@@ -1259,7 +1260,7 @@ public class CanvasItems {
 
       // If we didn't click on anything, clear the selection
       if( !shift_set ) {
-        clear_selection( "pressed B" );
+        clear_selection();
       }
 
       // Start the selection box
@@ -1388,7 +1389,6 @@ public class CanvasItems {
       _selector_index = -1;
       var was_selector = (current_tool == CanvasTool.SELECTOR);
       set_item_mode( _active, (was_selector ? CanvasItemMode.CURRENT : CanvasItemMode.NONE), "released A" );
-      selection_changed( was_selector ? _active : null, "cursor-released-1" );
       retval = true;
 
     // If we were drawing out a selection box, 
@@ -1403,7 +1403,6 @@ public class CanvasItems {
     // Indicate that we are done editing
     } else if( in_draw_mode() ) {
       set_item_mode( _active, ((add_mode != CanvasToolAddMode.MULTIPLE) ? CanvasItemMode.CURRENT : CanvasItemMode.NONE), "released B" );
-      selection_changed( _active, "cursor-released-2" );
       retval = true;
 
     // If we were move one or more items, make sure that they stay selected
@@ -1456,7 +1455,6 @@ public class CanvasItems {
 
     if( within != null ) {
       set_item_mode( within, CanvasItemMode.CURRENT, "show_contextual_menu" );
-      selection_changed( within, "show-contextual" );
       _canvas.queue_draw();
       create_contextual_menu( x, y );
     }
@@ -1622,7 +1620,6 @@ public class CanvasItems {
       insert_item( group, pos );
       _canvas.undo_buffer.add_item( new UndoItemGroup( group ) );
       _canvas.queue_draw();
-      selection_changed( group, "do-group" );
     }
   }
 
@@ -1778,7 +1775,7 @@ public class CanvasItems {
     var diffx      = 0.0;
     var diffy      = 0.0;
     var first_item = true;
-    clear_selection( "deserialize" );
+    clear_selection();
     for( Xml.Node* it=doc->get_root_element()->children; it!=null; it=it->next ) {
       if( (it->type == Xml.ElementType.ELEMENT_NODE) && (it->name == "item") ) {
         CanvasItem? item = null;

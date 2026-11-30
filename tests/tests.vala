@@ -228,6 +228,7 @@ public static int main (string[] args) {
 
   var tests = new AnnotatorTest.TestRunner ();
   tests.add( new AnnotatorTest.ExampleTest() );
+  tests.add( new AnnotatorTest.CanvasPropertiesPopoverTest() );
 
   // ADD NEW TESTS HERE
 
