@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.annotator\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 19:45-0600\n"
+"POT-Creation-Date: 2026-11-30 21:34-0600\n"
 "PO-Revision-Date: 2023-05-08 00:13+0900\n"
 "Last-Translator: lenemter <lenemter@gmail.com>\n"
 "Language-Team: none\n"
@@ -131,12 +131,12 @@ msgstr "Точки:"
 msgid "Text"
 msgstr "Текст"
 
-#: src/canvas_items/CanvasItemText.vala:1031 src/CanvasItems.vala:1493
+#: src/canvas_items/CanvasItemText.vala:1031 src/CanvasItems.vala:1491
 #: src/FormatBar.vala:60
 msgid "Copy"
 msgstr "Копировать"
 
-#: src/canvas_items/CanvasItemText.vala:1034 src/CanvasItems.vala:1494
+#: src/canvas_items/CanvasItemText.vala:1034 src/CanvasItems.vala:1492
 #: src/FormatBar.vala:66
 msgid "Cut"
 msgstr "Вырезать"
@@ -212,68 +212,68 @@ msgstr "Стикер"
 msgid "Image"
 msgstr "Обрезать изображение"
 
-#: src/CanvasItems.vala:597
+#: src/CanvasItems.vala:600
 #, fuzzy
 msgid "Open Insertion Image"
 msgstr "Открыть изображение"
 
-#: src/CanvasItems.vala:1411
+#: src/CanvasItems.vala:1410
 msgid "move items"
 msgstr "перемещение объекта"
 
-#: src/CanvasItems.vala:1497
+#: src/CanvasItems.vala:1495
 msgid "Delete"
 msgstr "Удалить"
 
-#: src/CanvasItems.vala:1500
+#: src/CanvasItems.vala:1498
 msgid "Group"
 msgstr ""
 
-#: src/CanvasItems.vala:1501
+#: src/CanvasItems.vala:1499
 msgid "Ungroup"
 msgstr ""
 
-#: src/CanvasItems.vala:1505
+#: src/CanvasItems.vala:1503
 msgid "Send to Front"
 msgstr "Переместить вперёд"
 
-#: src/CanvasItems.vala:1506
+#: src/CanvasItems.vala:1504
 msgid "Send Forward"
 msgstr ""
 
-#: src/CanvasItems.vala:1507
+#: src/CanvasItems.vala:1505
 #, fuzzy
 msgid "Send Backward"
 msgstr "Переместить назад"
 
-#: src/CanvasItems.vala:1508
+#: src/CanvasItems.vala:1506
 msgid "Send to Back"
 msgstr "Переместить назад"
 
-#: src/CanvasItems.vala:1512
+#: src/CanvasItems.vala:1510
 msgid "Save As Custom"
 msgstr "Сохранить как пользовательскую фигуру"
 
-#: src/CanvasItems.vala:1517
+#: src/CanvasItems.vala:1515
 msgid "Flatten"
 msgstr ""
 
-#: src/CanvasItems.vala:1668
+#: src/CanvasItems.vala:1666
 #, fuzzy
 msgid "send to front"
 msgstr "Переместить вперёд"
 
-#: src/CanvasItems.vala:1682
+#: src/CanvasItems.vala:1680
 #, fuzzy
 msgid "send forward"
 msgstr "Переместить назад"
 
-#: src/CanvasItems.vala:1696
+#: src/CanvasItems.vala:1694
 #, fuzzy
 msgid "send backward"
 msgstr "Переместить назад"
 
-#: src/CanvasItems.vala:1710
+#: src/CanvasItems.vala:1708
 #, fuzzy
 msgid "send to back"
 msgstr "Переместить назад"
@@ -759,7 +759,7 @@ msgstr ""
 msgid "Behavior"
 msgstr ""
 
-#: src/Preferences.vala:78 src/ReleaseNotes.vala:70
+#: src/Preferences.vala:78 src/ReleaseNotes.vala:69
 msgid "Close"
 msgstr ""
 
@@ -804,11 +804,11 @@ msgstr ""
 msgid "Show release notes on application startup after upgrading"
 msgstr ""
 
-#: src/ReleaseNotes.vala:36
+#: src/ReleaseNotes.vala:37
 msgid "Release Notes"
 msgstr ""
 
-#: src/ReleaseNotes.vala:221
+#: src/ReleaseNotes.vala:288
 #, c-format
 msgid "Release %s"
 msgstr ""
