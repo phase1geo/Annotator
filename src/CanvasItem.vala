@@ -55,6 +55,10 @@ public enum CanvasItemMode {
   // Ends?       When cursor is released.
   RESIZING,
 
+  // Means same thing as resizing but is placed on an item when it is first added to the canvas
+  // We we are done, an add command will be added to the undo buffer instead of a resize command.
+  ADDING,
+
   // Selectors?  Draw rotator selector only
   // Active?     Yes, this state is only valid when active is not null.
   // Starts?     When cursor is pressed on a rotation selector.
@@ -81,6 +85,7 @@ public enum CanvasItemMode {
       case SELECTED :  return( "selected" );
       case MOVING   :  return( "moving" );
       case RESIZING :  return( "resizing" );
+      case ADDING   :  return( "adding" );
       case ROTATING :  return( "rotating" );
       case EDITING  :  return( "editing" );
       case DRAWING  :  return( "drawing" );
@@ -95,6 +100,7 @@ public enum CanvasItemMode {
       case "selected" :  return( SELECTED );
       case "moving"   :  return( MOVING );
       case "resizing" :  return( RESIZING );
+      case "adding"   :  return( ADDING );
       case "rotating" :  return( ROTATING );
       case "editing"  :  return( EDITING );
       case "drawing"  :  return( DRAWING );
@@ -117,7 +123,7 @@ public enum CanvasItemMode {
   //-------------------------------------------------------------
   // Returns true if the item is being moved/resized
   public bool moving() {
-    return( (this == MOVING) || (this == RESIZING) || (this == ROTATING) );
+    return( (this == MOVING) || (this == RESIZING) || (this == ADDING) || (this == ROTATING) );
   }
 
   //-------------------------------------------------------------
@@ -131,13 +137,13 @@ public enum CanvasItemMode {
   // Returns the alpha value to use for drawing an item based on
   // the current mode
   public double alpha( double dflt = 1.0 ) {
-    return( ((this == ROTATING) || (this == MOVING) || (this == RESIZING)) ? (dflt * 0.5) : dflt );
+    return( ((this == ROTATING) || (this == MOVING) || (this == RESIZING) || (this == ADDING)) ? (dflt * 0.5) : dflt );
   }
 
   //-------------------------------------------------------------
   // Returns true if the canvas item should display the selectors
   public bool draw_selectors() {
-    return( (this == CURRENT) || (this == SELECTED) || (this == RESIZING) || (this == ROTATING) );
+    return( (this == CURRENT) || (this == SELECTED) || (this == RESIZING) || (this == ADDING) || (this == ROTATING) );
   }
 
   //-------------------------------------------------------------
@@ -146,6 +152,7 @@ public enum CanvasItemMode {
     switch( this ) {
       case CURRENT  :  return( kind.draw() );
       case SELECTED :  return( kind.draw_resizer() );
+      case ADDING   :
       case RESIZING :  return( kind.draw_resizer() );
       case ROTATING :  return( kind == CanvasPointType.ROTATOR );
       default       :  return( false );
@@ -404,8 +411,12 @@ public class CanvasItem {
   //-------------------------------------------------------------
   // Returns the undo item associated with a release of the given
   // selector
-  public virtual UndoItem? get_undo_item_for_selector( int index ) {
-    return( new UndoItemBoxChange.with_item( _( "resize item" ), this ) );
+  public virtual UndoItem? get_undo_item_for_selector( int index, int position ) {
+    if( mode == CanvasItemMode.ADDING ) {
+      return( new UndoItemAdd( this, position ) );
+    } else {
+      return( new UndoItemBoxChange.with_item( _( "resize item" ), this ) );
+    }
   }
 
   //-------------------------------------------------------------

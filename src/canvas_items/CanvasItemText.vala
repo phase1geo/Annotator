@@ -202,9 +202,9 @@ public class CanvasItemText : CanvasItemRotatable {
     return( _sel_cursors[index] );
   }
 
-  public override UndoItem? get_undo_item_for_selector( int index ) {
+  public override UndoItem? get_undo_item_for_selector( int index, int position ) {
     if( index == rotator_index ) {
-      return( base.get_undo_item_for_selector( index ) );
+      return( base.get_undo_item_for_selector( index, position ) );
     }
     return( new UndoItemTextResize( this, _orig_width, max_width ) );
   }

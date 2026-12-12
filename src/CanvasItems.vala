@@ -547,11 +547,11 @@ public class CanvasItems {
       _selector_index = -1;
     } else if( !in_edit_mode() && !in_draw_mode() ) {
       var sel_index = item.resize_selector();
-      set_item_mode( item, ((sel_index != -1) ? CanvasItemMode.RESIZING : CanvasItemMode.CURRENT), "add-item B" );
+      set_item_mode( item, ((sel_index != -1) ? CanvasItemMode.ADDING : CanvasItemMode.CURRENT), "add-item B" );
       _selector_index = sel_index;
     }
     _canvas.grab_focus();
-    if( undo ) {
+    if( undo && (item.mode != CanvasItemMode.ADDING) ) {
       _canvas.undo_buffer.add_item( new UndoItemAdd( item, (int)(_items.length() - 1) ) );
     }
     if( draw ) {
@@ -1136,48 +1136,6 @@ public class CanvasItems {
   // HANDLE MOUSE EVENTS
   //-------------------------------------------------------------
 
-  /*
-  // Selectors?  Do not draw any selectors
-  // Starts?     Default state
-  // Ends?       Not automatically
-  NONE,
-
-  // Selectors?  Draw all selectors, including rotation selector, in a blue color.
-  // Starts?     When single item is clicked (no shift), selection box overlaps (and nothing is selected), or when item is created.
-  // Ends?       Not automatically
-  CURRENT,
-
-  // Selectors?  Draw selectors (exclude rotation selector) in a white color
-  // Starts?     When item is shift clicked or selection box overlaps (when one item is in the CURRENT state).
-  // Ends?       Not automatically
-  SELECTED,
-
-  // Selectors?  Do not draw any selectors
-  // Starts?     When cursor is clicked within a selected item.  All selected items will be moved.
-  // Ends?       Ends when cursor is released after moving
-  MOVING,
-
-  // Selectors?  Draw selectors (exclude rotation selector) in a blue color.
-  // Starts?     When cursor is clicked within a selector.
-  // Ends?       When cursor is released.
-  RESIZING,
-
-  // Selectors?  Draw rotator selector only
-  // Starts?     When cursor is pressed on a rotation selector.
-  // Ends?       When cursor is released in this state.
-  ROTATING,
-
-  // Selectors?  Do not draw any selectors
-  // Starts?     When text item is created or when it is double-clicked.
-  // Ends?       When return key is pressed, when another item is selected, or when cursor is pressed outside the text item.
-  EDITING,
-
-  // Selectors?  Do not draw any selectors
-  // Starts?     When cursor is pressed and the draw tool is active (i.e., on item creation)
-  // Ends?       When cursor is released in this state.
-  DRAWING;
-  */
-
   //-------------------------------------------------------------
   // Called whenever the cursor is pressed.  Returns true if the
   // canvas should draw itself.
@@ -1375,7 +1333,7 @@ public class CanvasItems {
 
     // If we are finished dragging the selector, clear it
     if( _selector_index != -1 ) {
-      _canvas.undo_buffer.add_item( _active.get_undo_item_for_selector( _selector_index ) );
+      _canvas.undo_buffer.add_item( _active.get_undo_item_for_selector( _selector_index, (int)(_items.length() - 1) ) );
       if( current_tool == CanvasTool.IMAGE ) {
         add_image( (CanvasItemImage)_active );
       } else if( current_tool == CanvasTool.STICKER ) {

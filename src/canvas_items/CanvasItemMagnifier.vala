@@ -197,13 +197,13 @@ public class CanvasItemMagnifier : CanvasItem {
     return( null );
   }
 
-  public override UndoItem? get_undo_item_for_selector( int index ) {
+  public override UndoItem? get_undo_item_for_selector( int index, int position ) {
     if( index == 0 ) {
       return( new UndoItemMagnifierZoom( this, _orig_zoom, _zoom_factor ) );
     } else if( index == 2 ) {
       return( new UndoItemMagnifierFocus( this, _press2, points.index( 2 ) ) );
     } else {
-      return( base.get_undo_item_for_selector( index ) );
+      return( base.get_undo_item_for_selector( index, position ) );
     }
   }
 

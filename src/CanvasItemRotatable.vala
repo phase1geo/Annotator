@@ -274,12 +274,12 @@ public abstract class CanvasItemRotatable : CanvasItem {
 
   //-------------------------------------------------------------
   // Returns the undo item for a released selector
-  public override UndoItem? get_undo_item_for_selector( int index ) {
+  public override UndoItem? get_undo_item_for_selector( int index, int position ) {
     _rot_active = false;
     if( index == rotator_index ) {
       return( new UndoItemBoxChange.with_item( _( "rotate item" ), this ) );
     }
-    return( base.get_undo_item_for_selector( index ) );
+    return( base.get_undo_item_for_selector( index, position ) );
   }
 
   //-------------------------------------------------------------
