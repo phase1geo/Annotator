@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-30 21:34-0600\n"
-"PO-Revision-Date: 2026-05-31 09:44+0800\n"
+"PO-Revision-Date: 2026-12-29 01:15+0800\n"
 "Last-Translator: Peter Dave Hello <hsu@peterdavehello.org>\n"
 "Language-Team: \n"
 "Language: zh_TW\n"
@@ -129,77 +129,81 @@ msgid "New"
 msgstr "新功能"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:64
-#, fuzzy
 msgid "Added traditional Chinese translation (thanks to Peter Dave Hello)."
-msgstr "新增俄文翻譯（感謝 @lenemter）。"
+msgstr "新增繁體中文翻譯（感謝 Peter Dave Hello）。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:65
 msgid "Added cropping dimensions to window when cropping mode is enabled."
-msgstr ""
+msgstr "在裁切模式下，視窗會顯示裁切尺寸。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:66
 msgid "Added new selection toolbar button."
-msgstr ""
+msgstr "在工具列新增選取工具按鈕。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:67
 msgid ""
 "Added keyboard shortcut for Control+Shift+c to copy annotated image to "
 "clipboard (thanks to Gerhard Schaden)."
 msgstr ""
+"新增快速鍵 Control+Shift+c，"
+"可將標註後的圖片複製到剪貼簿（感謝 Gerhard Schaden）。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:68
 msgid ""
 "Added keyboard shortcut for Control+e to export with current export settings "
 "(thanks to Gerhard Schaden)."
 msgstr ""
+"新增快速鍵 Control+e，"
+"可依照目前的匯出設定匯出圖片（感謝 Gerhard Schaden）。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:69
 msgid ""
 "Added new modern arrow object to arrow toolbar button (thanks to Gerhard "
 "Schaden)."
 msgstr ""
+"在工具列的箭頭按鈕中新增現代箭頭（感謝 Gerhard Schaden）。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:70
 msgid ""
 "Added ability to change draggable export type from PNG to any other "
 "supported export type."
 msgstr ""
+"拖曳匯出時，除了 PNG 以外，"
+"也可以選擇其他支援的格式。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:71
-#, fuzzy
 msgid "Added support for rotating various annotation objects."
-msgstr "新增自訂貼圖功能。"
+msgstr "新增旋轉多種標註物件的功能。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:72
 msgid ""
 "Added support for selecting multiple annotation objects (including with "
 "selection box)."
 msgstr ""
+"現在可以同時選取多個標註物件，"
+"也可以用選取框來選取。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:73
-#, fuzzy
 msgid "Added support for grouping/ungrouping selected items."
-msgstr "新增插入圖片功能。"
+msgstr "新增將所選物件群組化及取消群組的功能。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:74
 msgid ""
 "Added support for moving items forward/backward by one in their Z-position."
-msgstr ""
+msgstr "現在可以將物件上移或下移一層。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:75
-#, fuzzy
 msgid ""
 "Added keyboard shortcuts for selecting/deselecting all annotation items."
-msgstr "新增建立標註物件、列印及顯示右鍵選單的鍵盤快速鍵。"
+msgstr "新增全選標註物件及取消全選的快速鍵。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:76
-#, fuzzy
 msgid "Added support for flattening annotation items to the background image."
-msgstr "新增按下 Escape 鍵取消選取畫布上所有物件的功能。"
+msgstr "現在可以將標註物件合併至背景圖片。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:77
 msgid "Added release notes output."
-msgstr ""
+msgstr "新增顯示版本資訊的功能。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:79
 #: data/io.github.phase1geo.annotator.appdata.xml.in:107
@@ -214,36 +218,37 @@ msgstr "變更"
 #: data/io.github.phase1geo.annotator.appdata.xml.in:81
 msgid ""
 "Changed toolbar default behavior from an insertion model to a modal one."
-msgstr ""
+msgstr "工具列預設會切換工具模式，不再直接插入物件。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:82
 msgid ""
 "Moved object properties to their respective toolbar button with a right-"
 "click."
-msgstr ""
+msgstr "物件屬性已移至對應的工具列按鈕，按右鍵即可設定。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:83
 msgid ""
 "Changed application ID from com.github.phase1geo.annotator to io.github."
 "phase1geo.annotator."
 msgstr ""
+"應用程式 ID 已從 com.github.phase1geo.annotator 改為 "
+"io.github.phase1geo.annotator。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:84
 msgid "Improved symbolic icons to be themeable."
-msgstr ""
+msgstr "符號圖示現在可配合佈景主題變化。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:85
-#, fuzzy
 msgid "Updated German translation (thanks to Benjamin Weis)."
-msgstr "更新德文翻譯（感謝 Hannes Fritz）。"
+msgstr "更新德文翻譯（感謝 Benjamin Weis）。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:86
 msgid "Changed image to automatically zoom to fit when cropping image."
-msgstr ""
+msgstr "裁切圖片時會自動縮放圖片以符合視窗大小。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:87
 msgid "Improved selection handles when cropping to always be the same size."
-msgstr ""
+msgstr "裁切時，選取框的控制點會維持固定大小。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:89
 #: data/io.github.phase1geo.annotator.appdata.xml.in:111
@@ -258,56 +263,51 @@ msgstr "問題修正"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:91
 msgid "Cleaned up compile warnings."
-msgstr ""
+msgstr "消除編譯警告。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:92
-#, fuzzy
 msgid "Fixed issues with color picker."
-msgstr "修正深色模式下圖示的顯示問題。"
+msgstr "修正顏色挑選器的問題。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:93
-#, fuzzy
 msgid "Fixed application name within system."
-msgstr "修正應用程式桌面動作的問題。"
+msgstr "修正系統顯示的應用程式名稱。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:94
-#, fuzzy
 msgid "Fixed potential application crash issue."
-msgstr "修正應用程式桌面動作的問題。"
+msgstr "修正可能導致應用程式意外終止的問題。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:95
-#, fuzzy
 msgid "Fixed issues with line and pencil properties."
-msgstr "修正應用程式桌面動作的問題。"
+msgstr "修正線條與鉛筆屬性的問題。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:96
 msgid "Fixed inner star radius to use a ratio."
-msgstr ""
+msgstr "改用比例設定星形的內半徑。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:97
-#, fuzzy
 msgid "Fixed issue with drawing with pencil."
-msgstr "修正深色模式下圖示的顯示問題。"
+msgstr "修正使用鉛筆繪圖時的問題。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:98
 msgid "Fixed memory allocation issue when changing star points."
-msgstr ""
+msgstr "修正變更星形角數時的記憶體分配問題。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:99
 msgid "Fixed contextual menu display when multiple items are drawn."
-msgstr ""
+msgstr "修正繪製多個物件時右鍵選單的顯示問題。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:100
 msgid ""
 "Fixed issue where scrollbar is displayed in contextual menu when it is not "
 "needed."
-msgstr ""
+msgstr "修正右鍵選單在不需要捲動時仍顯示捲軸的問題。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:101
 msgid ""
 "Fixed crop selection issues where selection boxes were not drawn where "
 "dragging was supported."
-msgstr ""
+msgstr "修正裁切時可拖曳的區域未顯示選取框的問題。"
 
 #: data/io.github.phase1geo.annotator.appdata.xml.in:109
 msgid "Updated Italian translation (thanks to Albano Battistella)."
