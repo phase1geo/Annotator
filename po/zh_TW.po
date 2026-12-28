@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: com.github.phase1geo.annotator\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-30 21:34-0600\n"
-"PO-Revision-Date: 2026-05-31 09:44+0800\n"
+"PO-Revision-Date: 2026-12-29 01:15+0800\n"
 "Last-Translator: Peter Dave Hello <hsu@peterdavehello.org>\n"
 "Language-Team: \n"
 "Language: zh_TW\n"
@@ -87,14 +87,12 @@ msgid "image crop"
 msgstr "裁切圖片"
 
 #: src/CanvasImage.vala:637
-#, fuzzy
 msgid "Image to Clipboard"
-msgstr "從剪貼簿貼上圖片"
+msgstr "已將圖片複製到剪貼簿"
 
 #: src/CanvasItemRotatable.vala:280
-#, fuzzy
 msgid "rotate item"
-msgstr "移動物件"
+msgstr "旋轉物件"
 
 #: src/canvas_items/CanvasItemBlur.vala:181
 msgid "Blur Amount:"
@@ -175,14 +173,12 @@ msgid "Line"
 msgstr "線條"
 
 #: src/CanvasItems.vala:125
-#, fuzzy
 msgid "Modern Arrow"
-msgstr "更多箭頭"
+msgstr "現代箭頭"
 
 #: src/CanvasItems.vala:126
-#, fuzzy
 msgid "Classic Arrow"
-msgstr "自訂箭頭"
+msgstr "經典箭頭"
 
 #: src/CanvasItems.vala:128
 msgid "Blur"
@@ -222,11 +218,11 @@ msgstr "刪除"
 
 #: src/CanvasItems.vala:1498
 msgid "Group"
-msgstr ""
+msgstr "群組化"
 
 #: src/CanvasItems.vala:1499
 msgid "Ungroup"
-msgstr ""
+msgstr "取消群組"
 
 #: src/CanvasItems.vala:1503
 msgid "Send to Front"
@@ -234,12 +230,11 @@ msgstr "移到最前面"
 
 #: src/CanvasItems.vala:1504
 msgid "Send Forward"
-msgstr ""
+msgstr "上移一層"
 
 #: src/CanvasItems.vala:1505
-#, fuzzy
 msgid "Send Backward"
-msgstr "移到最後面"
+msgstr "下移一層"
 
 #: src/CanvasItems.vala:1506
 msgid "Send to Back"
@@ -250,27 +245,22 @@ msgid "Save As Custom"
 msgstr "另存成自訂物件"
 
 #: src/CanvasItems.vala:1515
-#, fuzzy
 msgid "Flatten"
-msgstr "電量滿"
+msgstr "合併至背景"
 
 #: src/CanvasItems.vala:1666
-#, fuzzy
 msgid "send to front"
 msgstr "移到最前面"
 
 #: src/CanvasItems.vala:1680
-#, fuzzy
 msgid "send forward"
-msgstr "移到最後面"
+msgstr "上移一層"
 
 #: src/CanvasItems.vala:1694
-#, fuzzy
 msgid "send backward"
-msgstr "移到最後面"
+msgstr "下移一層"
 
 #: src/CanvasItems.vala:1708
-#, fuzzy
 msgid "send to back"
 msgstr "移到最後面"
 
@@ -295,9 +285,8 @@ msgid "Custom Shapes"
 msgstr "自訂形狀"
 
 #: src/CanvasToolbar.vala:160
-#, fuzzy
 msgid "Selection Tool"
-msgstr "選取"
+msgstr "選取工具"
 
 #: src/CanvasToolbar.vala:564
 msgid "Crop Image"
@@ -317,180 +306,155 @@ msgid ""
 "\n"
 "Right-click to change export type"
 msgstr ""
+"拖曳以建立圖片檔\n"
+"\n"
+"按右鍵可變更匯出格式"
 
 #: src/CanvasToolButton.vala:135
-#, fuzzy
 msgid "New Arrow Properties"
-msgstr "字型屬性"
+msgstr "新箭頭屬性"
 
 #: src/CanvasToolButton.vala:136
-#, fuzzy
 msgid "New Shape Properties"
-msgstr "屬性"
+msgstr "新形狀屬性"
 
 #: src/CanvasToolButton.vala:137
-#, fuzzy
 msgid "New Line Properties"
-msgstr "字型屬性"
+msgstr "新線條屬性"
 
 #: src/CanvasToolButton.vala:138
-#, fuzzy
 msgid "New Sticker Properties"
-msgstr "字型屬性"
+msgstr "新貼圖屬性"
 
 #: src/CanvasToolButton.vala:139
-#, fuzzy
 msgid "New Image Properties"
-msgstr "屬性"
+msgstr "新圖片屬性"
 
 #: src/CanvasToolButton.vala:140
-#, fuzzy
 msgid "New Sequence Properties"
-msgstr "字型屬性"
+msgstr "新序號屬性"
 
 #: src/CanvasToolButton.vala:141
-#, fuzzy
 msgid "New Pencil Properties"
-msgstr "字型屬性"
+msgstr "新鉛筆屬性"
 
 #: src/CanvasToolButton.vala:142
-#, fuzzy
 msgid "New Text Properties"
-msgstr "字型屬性"
+msgstr "新文字屬性"
 
 #: src/CanvasToolButton.vala:143
-#, fuzzy
 msgid "New Magnifier Properties"
-msgstr "字型屬性"
+msgstr "新放大鏡屬性"
 
 #: src/CanvasToolButton.vala:144
-#, fuzzy
 msgid "New Blur Properties"
-msgstr "屬性"
+msgstr "新模糊效果屬性"
 
 #: src/CanvasToolButton.vala:153
-#, fuzzy
 msgid "Selected Arrow Properties"
-msgstr "字型屬性"
+msgstr "所選箭頭屬性"
 
 #: src/CanvasToolButton.vala:154
-#, fuzzy
 msgid "Selected Shape Properties"
-msgstr "形狀顏色"
+msgstr "所選形狀屬性"
 
 #: src/CanvasToolButton.vala:155
-#, fuzzy
 msgid "Selected Line Properties"
-msgstr "字型屬性"
+msgstr "所選線條屬性"
 
 #: src/CanvasToolButton.vala:156
 msgid "Selected Sticker Properties"
-msgstr ""
+msgstr "所選貼圖屬性"
 
 #: src/CanvasToolButton.vala:157
-#, fuzzy
 msgid "Selected Image Properties"
-msgstr "字型屬性"
+msgstr "所選圖片屬性"
 
 #: src/CanvasToolButton.vala:158
 msgid "Selected Sequence Properties"
-msgstr ""
+msgstr "所選序號屬性"
 
 #: src/CanvasToolButton.vala:159
 msgid "Selected Pencil Properties"
-msgstr ""
+msgstr "所選鉛筆屬性"
 
 #: src/CanvasToolButton.vala:160
-#, fuzzy
 msgid "Selected Text Properties"
-msgstr "字型屬性"
+msgstr "所選文字屬性"
 
 #: src/CanvasToolButton.vala:161
 msgid "Selected Magnifier Properties"
-msgstr ""
+msgstr "所選放大鏡屬性"
 
 #: src/CanvasToolButton.vala:162
-#, fuzzy
 msgid "Selected Blur Properties"
-msgstr "字型屬性"
+msgstr "所選模糊效果屬性"
 
 #: src/CanvasToolButton.vala:332 src/CanvasToolButton.vala:339
 #: src/CanvasToolButton.vala:994
-#, fuzzy
 msgid "Font"
-msgstr "字型："
+msgstr "字型"
 
 #: src/CanvasToolButton.vala:446
 msgid "Right-click for tool options"
-msgstr ""
+msgstr "按右鍵可設定工具選項"
 
 #: src/CanvasToolButton.vala:544
-#, fuzzy
 msgid "Border"
-msgstr "形狀邊框"
+msgstr "邊框"
 
 #: src/CanvasToolButton.vala:562
-#, fuzzy
 msgid "Border Color"
-msgstr "形狀顏色"
+msgstr "邊框顏色"
 
 #: src/CanvasToolButton.vala:569 src/CanvasToolButton.vala:698
 #: src/CanvasToolButton.vala:908 src/CanvasToolButton.vala:1020
-#, fuzzy
 msgid "Choose Color"
-msgstr "形狀顏色"
+msgstr "選擇顏色"
 
 #: src/CanvasToolButton.vala:589
 msgid "Border Width"
 msgstr "邊框寬度"
 
 #: src/CanvasToolButton.vala:631
-#, fuzzy
 msgid "Border Dash"
-msgstr "邊框寬度"
+msgstr "邊框虛線樣式"
 
 #: src/CanvasToolButton.vala:692
-#, fuzzy
 msgid "Line Color"
-msgstr "已填入篩選器"
+msgstr "線條顏色"
 
 #: src/CanvasToolButton.vala:718
-#, fuzzy
 msgid "Line Width"
-msgstr "邊框寬度"
+msgstr "線條寬度"
 
 #: src/CanvasToolButton.vala:760
-#, fuzzy
 msgid "Line Dash"
-msgstr "折線圖"
+msgstr "線條虛線樣式"
 
 #: src/CanvasToolButton.vala:880
 msgid "Fill"
-msgstr ""
+msgstr "填滿"
 
 #: src/CanvasToolButton.vala:898
-#, fuzzy
 msgid "Fill Color"
-msgstr "已填入篩選器"
+msgstr "填滿顏色"
 
 #: src/CanvasToolButton.vala:941
 msgid "Alpha"
-msgstr ""
+msgstr "不透明度"
 
 #: src/CanvasToolButton.vala:968
-#, fuzzy
 msgid "Outline"
-msgstr "橢圓外框"
+msgstr "外框"
 
 #: src/CanvasToolButton.vala:1000
-#, fuzzy
 msgid "Select Font"
-msgstr "選取"
+msgstr "選擇字型"
 
 #: src/CanvasToolButton.vala:1014
-#, fuzzy
 msgid "Font Color"
-msgstr "套用字型色彩"
+msgstr "字型顏色"
 
 #: src/Canvas.vala:218
 msgid "Annotate new image?"
@@ -501,7 +465,6 @@ msgid "Pasting a new image to annotate will destroy the current annotation."
 msgstr "貼上新圖片進行標註將會覆蓋目前的標註內容。"
 
 #: src/CurrentItem.vala:83
-#, fuzzy
 msgid "Custom Shape"
 msgstr "自訂形狀"
 
@@ -515,11 +478,11 @@ msgstr "完成"
 
 #: src/Editor.vala:90
 msgid "Return to crop. Escape to cancel."
-msgstr ""
+msgstr "按 Enter 鍵裁切，按 Esc 鍵取消。"
 
 #: src/Editor.vala:115
 msgid "Click to select. Escape to cancel."
-msgstr ""
+msgstr "按一下即可選取，按 Esc 鍵取消。"
 
 #: src/Exporter.vala:53
 msgid "Export…"
@@ -660,7 +623,7 @@ msgstr "重做"
 
 #: src/MainWindow.vala:246
 msgid "Preferences…"
-msgstr ""
+msgstr "偏好設定…"
 
 #: src/MainWindow.vala:247
 msgid "Shortcuts Cheatsheet…"
@@ -668,7 +631,7 @@ msgstr "快速鍵速查表…"
 
 #: src/MainWindow.vala:248
 msgid "Release Notes…"
-msgstr ""
+msgstr "版本資訊…"
 
 #: src/MainWindow.vala:251
 msgid "About Annotator"
@@ -741,27 +704,33 @@ msgstr "開啟圖片檔案"
 
 #: src/Preferences.vala:36
 msgid "Preferences"
-msgstr ""
+msgstr "偏好設定"
 
 #: src/Preferences.vala:52
 msgid "Behavior"
-msgstr ""
+msgstr "行為"
 
 #: src/Preferences.vala:78 src/ReleaseNotes.vala:69
 msgid "Close"
-msgstr ""
+msgstr "關閉"
 
 #: src/Preferences.vala:100
 msgid ""
 "<b>Classic</b>: Inserts single annotation item in center of visible canvas "
 "on toolbar button click.  Item is immediately selected."
 msgstr ""
+"<b>經典</b>：點選工具列按鈕後，"
+"會在畫布可見區域的中央插入一個標註物件，"
+"並立即選取該物件。"
 
 #: src/Preferences.vala:101
 msgid ""
 "<b>Single</b>: Inserts single annotation item after toolbar button selected "
 "and click/drag within canvas.  Item is immediately selected."
 msgstr ""
+"<b>單次</b>：選擇工具列按鈕後，"
+"在畫布上點選或拖曳即可插入一個標註物件，"
+"並立即選取該物件。"
 
 #: src/Preferences.vala:102
 msgid ""
@@ -769,38 +738,38 @@ msgid ""
 "toolbar button selected and click/drag within canvas.  Item is not selected "
 "after."
 msgstr ""
+"<b>連續</b>：選擇工具列按鈕後，"
+"可在畫布上反覆點選或拖曳，插入多個標註物件。"
+"插入後不會自動選取物件。"
 
 #: src/Preferences.vala:104
-#, fuzzy
 msgid "Annotation item add mode"
-msgstr "標註指令"
+msgstr "新增標註物件的模式"
 
 #: src/Preferences.vala:105
-#, fuzzy
 msgid "Classic"
-msgstr "自訂箭頭"
+msgstr "經典"
 
 #: src/Preferences.vala:105
 msgid "Single"
-msgstr ""
+msgstr "單次"
 
 #: src/Preferences.vala:105
-#, fuzzy
 msgid "Multiple"
-msgstr "多重輸入"
+msgstr "連續"
 
 #: src/Preferences.vala:109
 msgid "Show release notes on application startup after upgrading"
-msgstr ""
+msgstr "升級後啟動應用程式時顯示版本資訊"
 
 #: src/ReleaseNotes.vala:37
 msgid "Release Notes"
-msgstr ""
+msgstr "版本資訊"
 
 #: src/ReleaseNotes.vala:288
 #, c-format
 msgid "Release %s"
-msgstr ""
+msgstr "%s 版"
 
 #: src/Resizer.vala:191 src/StickerSet.vala:75
 msgid "Cancel"
@@ -2129,7 +2098,7 @@ msgstr "模糊程度"
 
 #: src/undo_actions/UndoItemGroup.vala:29
 msgid "group"
-msgstr ""
+msgstr "群組化"
 
 #: src/undo_actions/UndoItemMagnifierFocus.vala:31
 msgid "magnifier focus change"
@@ -2156,9 +2125,8 @@ msgid "sequence number change"
 msgstr "序號變更"
 
 #: src/undo_actions/UndoItemsFlatten.vala:40
-#, fuzzy
 msgid "flatten items"
-msgstr "移動物件"
+msgstr "將物件合併至背景"
 
 #: src/undo_actions/UndoItemStarPoints.vala:31
 msgid "start points change"
@@ -2170,7 +2138,7 @@ msgstr "調整文字大小"
 
 #: src/undo_actions/UndoItemUngroup.vala:29
 msgid "ungroup"
-msgstr ""
+msgstr "取消群組"
 
 #: src/undo_actions/UndoTextClearTags.vala:31
 msgid "clear formatting"
@@ -2238,9 +2206,8 @@ msgid "New From Clipboard"
 msgstr "從剪貼簿開新檔"
 
 #: data/io.github.phase1geo.annotator.shortcuts.ui:42
-#, fuzzy
 msgid "Copy Image To Clipboard"
-msgstr "複製到剪貼簿"
+msgstr "複製圖片到剪貼簿"
 
 #: data/io.github.phase1geo.annotator.shortcuts.ui:58
 msgid "Undo/Redo"
